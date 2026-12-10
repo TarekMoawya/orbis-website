@@ -1,135 +1,37 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Orbis Clinic Suite — Dental Clinic Management Software in Egypt</title>
-<meta name="description" content="Complete dental clinic management software: FDI dental charting, appointments, Egyptian billing with Vodafone Cash &amp; InstaPay, automatic inventory and AI financial insights — 800 EGP/month.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Orbis Clinic Suite | Dental Clinic Management Software — Orbis</title>
+<meta name="description" content="Complete dental clinic management software built for Egypt: FDI dental chart, appointments, EGP billing with Vodafone Cash &amp; InstaPay, automatic inventory and profit reports — 800 EGP/mo for 4 accounts.">
 <link rel="canonical" href="https://orbissolutionscom.org/clinic/">
 <link rel="alternate" hreflang="en" href="https://orbissolutionscom.org/clinic/">
 <link rel="alternate" hreflang="ar" href="https://orbissolutionscom.org/ar/clinic/">
 <link rel="alternate" hreflang="x-default" href="https://orbissolutionscom.org/clinic/">
-
+<meta name="theme-color" content="#06141c">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Orbis Clinic Suite">
-<meta property="og:title" content="Orbis Clinic Suite — Dental Clinic Management Software in Egypt">
-<meta property="og:description" content="Surface-level FDI dental charting, appointments, automatic supply stock, EGP billing and AI financial insights — 800 EGP/mo + 150 EGP per extra user.">
-<meta property="og:url" content="https://orbissolutionscom.org/clinic/">
-<meta property="og:image" content="https://orbissolutionscom.org/assets/work/clinic-dental-chart.webp">
 <meta property="og:locale" content="en_US">
-<meta property="og:locale:alternate" content="ar_EG">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Orbis Clinic Suite — Dental Clinic Management Software">
-<meta name="twitter:description" content="FDI dental chart, appointments, EGP billing, auto-stock and profit reports — 800 EGP/mo.">
-<meta name="twitter:image" content="https://orbissolutionscom.org/assets/work/clinic-dental-chart.webp">
-
+<meta property="og:site_name" content="Orbis Solutions">
+<meta property="og:url" content="https://orbissolutionscom.org/clinic/">
+<meta property="og:title" content="Orbis Clinic Suite | Dental Clinic Management Software">
+<meta property="og:description" content="FDI dental chart, one-screen patient visit, EGP billing with Vodafone Cash &amp; InstaPay, automatic stock and profit reports — 800 EGP/mo (4 accounts) + 150 EGP per extra user.">
+<meta property="og:image" content="https://orbissolutionscom.org/assets/work/clinic-dental-chart.webp">
 <link rel="icon" type="image/png" href="../assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/css/orbis.css">
-<style>
-  .clinic-pricing-grid {
-    display: grid;
-    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
-    gap: 24px;
-    align-items: stretch;
-  }
-  .calc-box {
-    margin-top: 18px;
-    padding: 18px;
-    border-radius: var(--r-md);
-    background: var(--surface-subtle);
-    border: 1px solid var(--line);
-    display: grid;
-    gap: 14px;
-  }
-  .calc-row {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: space-between;
-    gap: 12px;
-  }
-  .stepper {
-    display: inline-flex;
-    align-items: center;
-    border: 1px solid var(--line-strong);
-    border-radius: var(--r-sm);
-    background: var(--surface);
-    overflow: hidden;
-  }
-  .stepper button {
-    width: 38px;
-    height: 38px;
-    border: 0;
-    background: transparent;
-    font-size: 18px;
-    font-weight: 700;
-    color: var(--ink);
-  }
-  .stepper button:hover { background: var(--bg); }
-  .stepper output {
-    min-width: 44px;
-    text-align: center;
-    font-weight: 700;
-    font-size: 16px;
-  }
-  .calc-total {
-    padding-top: 12px;
-    border-top: 1px solid var(--line);
-    display: flex;
-    align-items: baseline;
-    justify-content: space-between;
-    gap: 12px;
-  }
-  .calc-total strong {
-    font-size: 1.55rem;
-    color: var(--clinic);
-  }
-  .included-card {
-    background: var(--surface);
-    border: 1px solid var(--line);
-    border-radius: var(--r-lg);
-    padding: 28px 24px;
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
-  }
-  .included-card ul {
-    list-style: none;
-    margin: 0;
-    padding: 0;
-    display: grid;
-    gap: 11px;
-  }
-  .included-card li {
-    display: flex;
-    align-items: flex-start;
-    gap: 9px;
-    font-size: 14.5px;
-    color: var(--ink-2);
-  }
-  .included-card li svg {
-    width: 16px;
-    height: 16px;
-    color: var(--teal);
-    flex-shrink: 0;
-    margin-top: 4px;
-  }
-  @media (max-width: 860px) {
-    .clinic-pricing-grid { grid-template-columns: 1fr; }
-  }
-</style>
-
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;700&family=Figtree:wght@400;500;600;700&display=swap">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   "name": "Orbis Clinic Suite",
+  "description": "Dental clinic management software built for Egypt: FDI dental chart, appointments, billing with Vodafone Cash and InstaPay, automatic inventory and profit reports.",
   "applicationCategory": "MedicalApplication",
   "operatingSystem": "Windows, Android",
   "inLanguage": ["en", "ar"],
+  "url": "https://orbissolutionscom.org/clinic/",
+  "image": "https://orbissolutionscom.org/assets/work/clinic-dental-chart.webp",
   "offers": {
     "@type": "Offer",
     "priceCurrency": "EGP",
@@ -143,223 +45,458 @@
   }
 }
 </script>
+<style>
+:root {
+  --bg: #06141c;
+  --bg-2: #0a1e29;
+  --panel: #0d2633;
+  --ink: #eaf4f7;
+  --muted: #9db4be;
+  --line: #17333f;
+  --blue: #2f7bff;
+  --teal: #19d3c0;
+  --danger: #ff8a8a;
+  --on-accent: #04121a;
+  --font: "Figtree", system-ui, -apple-system, sans-serif;
+  --display: "Unbounded", "Arial Black", system-ui, sans-serif;
+  --r: 16px;
+  --max: 1180px;
+  --head: 84px;
+  --ease: cubic-bezier(.2, .8, .2, 1);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: var(--head); }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 400 1.04rem/1.65 var(--font); -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+img, video { max-width: 100%; display: block; }
+a { color: inherit; }
+button, input, select { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--teal); outline-offset: 3px; border-radius: 6px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition: none !important; animation: none !important; } }
+
+.wrap { max-width: var(--max); margin-inline: auto; padding-inline: 16px; }
+@media (min-width: 600px) { .wrap { padding-inline: 24px; } }
+h1, h2, h3 { font-family: var(--display); font-weight: 700; line-height: 1.2; letter-spacing: -.02em; margin: 0; text-wrap: balance; }
+h1 { font-size: clamp(1.85rem, 4.4vw, 3.1rem); }
+h2 { font-size: clamp(1.45rem, 3.4vw, 2.2rem); }
+h3 { font-size: 1.05rem; font-family: var(--font); letter-spacing: 0; }
+p { margin: 0; }
+.eyebrow { font-weight: 600; font-size: .85rem; letter-spacing: .08em; text-transform: uppercase; color: var(--teal); }
+.lede { color: var(--muted); font-size: 1.08rem; max-width: 62ch; }
+.grad { background: linear-gradient(100deg, var(--blue), var(--teal)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.small { color: var(--muted); font-size: .92rem; }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 46px; padding: 12px 22px; border-radius: 999px; font-weight: 600; font-size: .96rem; line-height: 1.3; text-decoration: none; text-align: center; border: 1px solid transparent; cursor: pointer; transition: transform .2s var(--ease), background .2s, border-color .2s; }
+.btn:hover { transform: translateY(-1px); }
+.btn-primary { background: var(--teal); color: var(--on-accent); }
+.btn-primary:hover { background: color-mix(in srgb, var(--teal) 85%, white); }
+.btn-ghost { border-color: var(--line); background: color-mix(in srgb, var(--panel) 60%, transparent); }
+.btn-ghost:hover { border-color: var(--muted); }
+.arrow { transition: transform .2s var(--ease); }
+a:hover > .arrow { transform: translateX(3px); }
+
+/* ---------- Header ---------- */
+.header { position: sticky; top: 0; z-index: 50; padding-top: calc(env(safe-area-inset-top, 0px) + 10px); }
+.bar { position: relative; display: flex; align-items: center; gap: 10px; padding: 8px 8px 8px 14px; border: 1px solid var(--line); border-radius: 999px; background: color-mix(in srgb, var(--bg-2) 86%, transparent); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); }
+.brand { display: grid; text-decoration: none; line-height: 1.2; margin-inline-end: auto; min-width: 0; }
+.brand b { font-family: var(--display); font-size: .98rem; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.brand small { color: var(--muted); font-size: .78rem; white-space: nowrap; }
+.nav { display: none; }
+.nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 2px; }
+.nav a { display: block; padding: 9px 12px; border-radius: 999px; color: var(--muted); text-decoration: none; font-weight: 500; font-size: .93rem; white-space: nowrap; }
+.nav a:hover { color: var(--ink); background: var(--panel); }
+.back { display: none; color: var(--muted); font-size: .86rem; text-decoration: none; white-space: nowrap; }
+.back:hover { color: var(--ink); }
+.lang { padding: 7px 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); text-decoration: none; font-size: .86rem; font-weight: 600; white-space: nowrap; }
+.lang:hover { border-color: var(--teal); }
+.bar .btn { min-height: 42px; padding: 10px 18px; font-size: .92rem; white-space: nowrap; }
+.bar-cta { display: none; }
+.burger { width: 42px; height: 42px; border-radius: 50%; border: 1px solid var(--line); background: var(--panel); cursor: pointer; display: grid; place-items: center; flex: none; }
+.burger span { display: block; width: 16px; height: 2px; background: var(--ink); border-radius: 2px; position: relative; transition: background .2s; }
+.burger span::before, .burger span::after { content: ""; position: absolute; left: 0; width: 16px; height: 2px; background: var(--ink); border-radius: 2px; transition: transform .3s var(--ease); }
+.burger span::before { top: -5px; } .burger span::after { top: 5px; }
+.burger[aria-expanded="true"] span { background: transparent; }
+.burger[aria-expanded="true"] span::before { transform: translateY(5px) rotate(45deg); }
+.burger[aria-expanded="true"] span::after { transform: translateY(-5px) rotate(-45deg); }
+.drop { position: absolute; inset-inline: 0; top: calc(100% + 8px); display: none; gap: 4px; padding: 12px; border: 1px solid var(--line); border-radius: 20px; background: var(--bg-2); box-shadow: 0 30px 60px -30px #000; }
+.drop.open { display: grid; }
+.drop a:not(.btn) { padding: 12px; border-radius: 12px; text-decoration: none; font-weight: 500; }
+.drop a:not(.btn):hover { background: var(--panel); }
+.drop .btn { margin-top: 6px; }
+@media (min-width: 520px) { .bar-cta { display: inline-flex; } }
+@media (min-width: 1020px) {
+  .nav, .back { display: block; }
+  .burger, .drop, .drop.open { display: none; }
+}
+
+section { padding-block: clamp(56px, 9vw, 108px); }
+.alt { background: var(--bg-2); border-block: 1px solid var(--line); }
+.head { display: grid; gap: 12px; max-width: 760px; margin-bottom: clamp(28px, 5vw, 44px); }
+.after { margin-top: 32px; }
+
+/* ---------- Hero & Video ---------- */
+.hero { position: relative; padding-top: clamp(36px, 7vw, 76px); overflow: hidden; }
+.hero::before { content: ""; position: absolute; inset: -30% -20% auto; height: 760px; background: radial-gradient(closest-side at 50% 30%, color-mix(in srgb, var(--blue) 24%, transparent), transparent 70%), radial-gradient(closest-side at 70% 50%, color-mix(in srgb, var(--teal) 16%, transparent), transparent 70%); pointer-events: none; }
+.hero .wrap { position: relative; display: grid; gap: 28px; }
+@media (min-width: 960px) {
+  .hero .wrap { grid-template-columns: minmax(0, 1.02fr) minmax(0, 1.08fr); align-items: center; gap: 42px; }
+}
+.hero-copy { display: grid; gap: 18px; justify-items: start; }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.actions .btn { flex: 1 1 200px; }
+@media (min-width: 600px) { .actions .btn { flex: 0 0 auto; } }
+.strip { list-style: none; margin: 6px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.strip li { display: inline-flex; align-items: center; gap: 8px; padding: 7px 13px; border: 1px solid var(--line); border-radius: 999px; background: color-mix(in srgb, var(--bg-2) 70%, transparent); font-size: .88rem; }
+.strip svg { width: 15px; height: 15px; color: var(--teal); flex: none; }
+
+.frame { border-radius: 18px; padding: 6px; background: linear-gradient(180deg, var(--line), transparent); }
+.frame-inner { position: relative; border-radius: 12px; overflow: hidden; border: 1px solid var(--line); background: #000; }
+.frame-inner img { width: 100%; height: auto; }
+
+.video-box { display: grid; gap: 10px; }
+.video-stage { position: relative; aspect-ratio: 16 / 9; background: #000; }
+.video-stage video { width: 100%; height: 100%; object-fit: cover; }
+.video-poster { position: relative; width: 100%; height: 100%; cursor: pointer; border: 0; padding: 0; background: #000; display: block; text-align: inherit; }
+.video-poster img { width: 100%; height: 100%; object-fit: cover; }
+.video-scrim { position: absolute; inset: 0; background: linear-gradient(180deg, transparent 42%, rgba(4, 18, 26, .86) 100%); display: flex; align-items: flex-end; justify-content: space-between; gap: 14px; padding: 18px; }
+.play-pill { display: inline-flex; align-items: center; gap: 10px; padding: 10px 18px; border-radius: 999px; background: var(--teal); color: var(--on-accent); font-weight: 700; font-size: .95rem; box-shadow: 0 12px 28px rgba(0, 0, 0, .45); transition: transform .2s var(--ease), background .2s; }
+.video-poster:hover .play-pill { transform: scale(1.03); background: color-mix(in srgb, var(--teal) 85%, white); }
+.play-pill svg { width: 18px; height: 18px; }
+.video-dur { padding: 5px 12px; border-radius: 999px; background: rgba(6, 20, 28, .82); border: 1px solid var(--line); color: var(--ink); font-size: .85rem; font-weight: 600; }
+.video-cap { color: var(--muted); font-size: .9rem; }
+
+/* ---------- Cards ---------- */
+.cards { display: grid; gap: 14px; grid-template-columns: 1fr; }
+@media (min-width: 680px) { .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1000px) { .cards.three { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.card { display: grid; gap: 10px; align-content: start; padding: 22px; border-radius: var(--r); background: var(--bg); border: 1px solid var(--line); }
+section:not(.alt) .card { background: var(--bg-2); }
+.card p { color: var(--muted); font-size: .96rem; }
+.ico { width: 40px; height: 40px; border-radius: 11px; display: grid; place-items: center; background: color-mix(in srgb, var(--teal) 12%, var(--panel)); color: var(--teal); border: 1px solid var(--line); }
+.ico svg { width: 20px; height: 20px; }
+
+/* ---------- Screenshots ---------- */
+.tabs { display: flex; gap: 6px; overflow-x: auto; padding: 4px; border: 1px solid var(--line); border-radius: 999px; background: var(--bg-2); width: max-content; max-width: 100%; margin-bottom: 14px; scrollbar-width: none; }
+.tabs::-webkit-scrollbar { display: none; }
+.tab { padding: 9px 16px; border-radius: 999px; border: 0; background: none; cursor: pointer; font-size: .92rem; font-weight: 500; color: var(--muted); white-space: nowrap; }
+.tab:hover { color: var(--ink); }
+.tab[aria-selected="true"] { background: var(--panel); color: var(--ink); box-shadow: inset 0 0 0 1px var(--line); }
+.shot { margin: 0; display: grid; gap: 12px; }
+.shot img { transition: opacity .25s; }
+.shot figcaption { color: var(--muted); font-size: .95rem; max-width: 70ch; }
+.zoom-note { color: var(--muted); font-size: .85rem; }
+
+/* ---------- Pricing ---------- */
+.pricing-grid { display: grid; gap: 18px; grid-template-columns: 1fr; }
+@media (min-width: 880px) { .pricing-grid { grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); align-items: stretch; } }
+.plan { display: flex; flex-direction: column; gap: 14px; padding: clamp(22px, 4vw, 32px); border-radius: 20px; border: 1px solid var(--line); background: linear-gradient(135deg, color-mix(in srgb, var(--teal) 9%, var(--bg-2)), var(--bg-2) 65%); }
+.plan.hot { border-color: var(--teal); }
+.plan .tag { align-self: start; padding: 3px 12px; border-radius: 999px; background: var(--teal); color: var(--on-accent); font-size: .82rem; font-weight: 700; }
+.plan .who { color: var(--muted); font-size: .96rem; }
+.plan .price { font-size: 1.05rem; color: var(--muted); }
+.plan .price b { font-size: clamp(1.9rem, 5vw, 2.5rem); color: var(--ink); font-weight: 700; font-family: var(--display); }
+.plan .seats { font-weight: 600; padding-top: 12px; border-top: 1px solid var(--line); }
+.plan ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 9px; }
+.plan li { display: grid; grid-template-columns: 20px 1fr; gap: 8px; font-size: .96rem; }
+.plan li svg { width: 18px; height: 18px; color: var(--teal); margin-top: 4px; }
+.plan .btn { margin-top: auto; width: 100%; }
+
+.calc { padding: 16px; border-radius: 14px; background: var(--bg); border: 1px solid var(--line); display: grid; gap: 12px; }
+.calc-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; font-size: .95rem; }
+.stepper { display: inline-flex; align-items: center; border-radius: 999px; border: 1px solid var(--line); background: var(--bg-2); overflow: hidden; }
+.stepper button { width: 38px; height: 38px; border: 0; background: transparent; color: var(--ink); font-size: 1.2rem; font-weight: 700; cursor: pointer; }
+.stepper button:hover { background: var(--panel); color: var(--teal); }
+.stepper output { min-width: 42px; text-align: center; font-weight: 700; }
+.calc-total { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; padding-top: 10px; border-top: 1px solid var(--line); }
+.calc-total strong { font-size: 1.3rem; color: var(--teal); }
+
+/* ---------- FAQ ---------- */
+.faq { display: grid; gap: 10px; max-width: 860px; }
+.faq details { border: 1px solid var(--line); border-radius: 14px; background: var(--bg); }
+.faq summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; gap: 14px; align-items: center; padding: 16px 18px; font-weight: 600; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; flex: none; width: 28px; height: 28px; display: grid; place-items: center; border-radius: 50%; border: 1px solid var(--line); color: var(--teal); font-size: 1.1rem; line-height: 1; }
+.faq details[open] summary::after { content: "−"; }
+.faq details p { padding: 0 18px 18px; color: var(--muted); }
+.faq-cta { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+
+/* ---------- Demo form ---------- */
+.demo { display: grid; gap: 28px; border-radius: 28px; border: 1px solid var(--line); background: radial-gradient(120% 140% at 0% 0%, color-mix(in srgb, var(--blue) 26%, var(--bg-2)), var(--bg-2) 60%); padding: clamp(20px, 5vw, 52px); }
+@media (min-width: 900px) { .demo { grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 44px; } }
+.demo-copy { display: grid; gap: 14px; align-content: start; }
+.demo-copy dl { margin: 10px 0 0; display: grid; gap: 4px; }
+.demo-copy dt { color: var(--muted); font-size: .88rem; }
+.demo-copy dd { margin: 0; font-weight: 600; }
+.demo-copy dd a { text-decoration: none; }
+form { display: grid; gap: 16px; padding: clamp(18px, 4vw, 26px); border-radius: 20px; background: var(--bg); border: 1px solid var(--line); min-width: 0; }
+.field { display: grid; gap: 6px; }
+.field > label, legend { font-size: .95rem; font-weight: 600; }
+.opt { color: var(--muted); font-weight: 400; font-size: .85rem; }
+.req { color: var(--teal); }
+input[type="text"] { width: 100%; min-height: 48px; padding: 11px 13px; border-radius: 12px; border: 1px solid var(--line); background: var(--bg-2); color: var(--ink); }
+input[type="text"]:focus { border-color: var(--teal); outline: 2px solid color-mix(in srgb, var(--teal) 40%, transparent); outline-offset: 1px; }
+input[aria-invalid="true"] { border-color: var(--danger); }
+fieldset { border: 0; margin: 0; padding: 0; display: grid; gap: 8px; min-width: 0; }
+legend { padding: 0; margin-bottom: 8px; }
+.choices { display: flex; flex-wrap: wrap; gap: 8px; }
+.choice { position: relative; }
+.choice input { position: absolute; opacity: 0; inset: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; }
+.choice span { display: inline-flex; align-items: center; min-height: 44px; padding: 10px 16px; border-radius: 999px; border: 1px solid var(--line); background: var(--bg-2); font-size: .95rem; }
+.choice input:checked + span { border-color: var(--teal); background: color-mix(in srgb, var(--teal) 16%, var(--bg-2)); }
+.choice input:focus-visible + span { outline: 2px solid var(--teal); outline-offset: 2px; }
+.error { color: var(--danger); font-size: .88rem; min-height: 0; }
+.error:empty { display: none; }
+form .btn { width: 100%; }
+.form-help { color: var(--muted); font-size: .88rem; }
+.status { font-size: .95rem; padding: 12px 14px; border-radius: 12px; border: 1px solid var(--line); background: var(--bg-2); }
+.status:empty { display: none; }
+.status a { color: var(--teal); }
+
+/* ---------- Footer ---------- */
+footer { padding-block: 44px 32px; color: var(--muted); font-size: .93rem; border-top: 1px solid var(--line); }
+.foot { display: grid; gap: 22px; }
+@media (min-width: 760px) { .foot { grid-template-columns: 1.2fr 1fr 1fr; } }
+.foot b { color: var(--ink); font-size: 1.05rem; }
+.foot ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.foot a { text-decoration: none; }
+.foot a:hover { color: var(--ink); }
+.foot-base { margin-top: 26px; padding-top: 18px; border-top: 1px solid var(--line); font-size: .86rem; }
+
+.sticky-cta { position: fixed; inset-inline: 0; bottom: 0; z-index: 45; padding: 10px 16px calc(env(safe-area-inset-bottom, 0px) + 10px); background: linear-gradient(0deg, var(--bg) 60%, transparent); transition: transform .3s var(--ease), opacity .3s, visibility 0s; }
+.sticky-cta .btn { width: 100%; box-shadow: 0 14px 30px -14px #000; }
+.sticky-cta.hide { transform: translateY(110%); opacity: 0; visibility: hidden; transition: transform .3s var(--ease), opacity .3s, visibility 0s .3s; }
+@media (max-width: 759px) { body { padding-bottom: calc(env(safe-area-inset-bottom, 0px) + 76px); } }
+@media (min-width: 760px) { .sticky-cta { display: none; } }
+
+/* ---------- Lightbox ---------- */
+.zoomable { cursor: zoom-in; }
+.zoom-hint { position: absolute; right: 10px; bottom: 10px; width: 40px; height: 40px; display: grid; place-items: center; border-radius: 50%; border: 1px solid var(--line); background: rgba(6, 20, 28, .82); color: var(--ink); cursor: pointer; }
+.zoom-hint svg { width: 18px; height: 18px; }
+.zoom-hint:hover, .zoom-hint:focus-visible { border-color: var(--teal); }
+body.lb-open { overflow: hidden; }
+.lightbox { position: fixed; inset: 0; z-index: 100; display: none; flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 64px 12px 20px; background: rgba(3, 10, 14, .96); }
+.lightbox.open { display: flex; }
+.lightbox img { max-width: min(100%, 1600px); max-height: calc(100dvh - 150px); width: auto; height: auto; border-radius: 10px; border: 1px solid var(--line); background: #000; object-fit: contain; touch-action: pinch-zoom; }
+.lightbox figcaption { color: var(--muted); font-size: .9rem; text-align: center; max-width: 70ch; }
+.lb-btn { position: absolute; width: 46px; height: 46px; display: grid; place-items: center; border-radius: 50%; border: 1px solid var(--line); background: var(--panel); color: var(--ink); cursor: pointer; font-size: 1.4rem; line-height: 1; }
+.lb-btn:hover, .lb-btn:focus-visible { border-color: var(--teal); outline: none; }
+.lb-close { top: 12px; right: 12px; }
+.lb-prev, .lb-next { top: 50%; margin-top: -23px; }
+.lb-prev { left: 12px; }
+.lb-next { right: 12px; }
+.lightbox.single .lb-prev, .lightbox.single .lb-next { display: none; }
+@media (max-width: 760px) { .lb-prev, .lb-next { top: auto; bottom: 14px; margin-top: 0; } .lightbox { padding-bottom: 76px; } }
+</style>
 </head>
-<body class="theme-clinic has-sticky-cta">
-<a class="skip-link" href="#main">Skip to content</a>
+<body>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
   <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
-  <symbol id="i-expand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></symbol>
   <symbol id="i-play" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5-11-6.5z"/></symbol>
+  <symbol id="i-tooth" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 3.5c-2.5 0-4 2-4 4.5 0 3 1.5 4.5 2 7s1 6 2.7 6c1.6 0 1.6-4.5 3.8-4.5s2.2 4.5 3.8 4.5c1.7 0 2.2-3.5 2.7-6s2-4 2-7c0-2.5-1.5-4.5-4-4.5-1.8 0-2.6 1-4.5 1s-2.7-1-4.5-1z"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></symbol>
+  <symbol id="i-cash" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="6" width="19" height="12" rx="2"/><circle cx="12" cy="12" r="2.6"/><path d="M6 9.5v5M18 9.5v5"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8l-9-5-9 5 9 5 9-5z"/><path d="M3 8v8l9 5 9-5V8M12 13v8"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19h16M7 15v-4M12 15V7M17 15v-6"/></symbol>
+  <symbol id="i-people" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c.6-3.4 3-5.5 6-5.5s5.4 2.1 6 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M16.5 14.3c2.3.3 4 2 4.5 4.7"/></symbol>
   <symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol>
   <symbol id="i-devices" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="14" height="10" rx="1.5"/><path d="M6 18h6M9 14v4"/><rect x="16" y="8" width="6" height="12" rx="1.5"/></symbol>
-  <symbol id="i-people" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c.6-3.4 3-5.5 6-5.5s5.4 2.1 6 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M16.5 14.3c2.3.3 4 2 4.5 4.7"/></symbol>
 </svg>
 
-<header class="site-header">
-  <div class="wrap header-inner">
-    <a class="brand" href="#main">
-      <img src="../assets/logo.png" alt="Orbis" width="30" height="30">
-      <span class="brand-name">Orbis Clinic Suite</span>
-      <span class="brand-sub">Dental Management</span>
-    </a>
-
-    <nav aria-label="Clinic page sections">
-      <ul class="nav-links">
-        <li><a href="#intro-video">Intro Video</a></li>
-        <li><a href="#workflow">Workflow</a></li>
-        <li><a href="#screenshots">Screens</a></li>
-        <li><a href="#pricing">Pricing</a></li>
-        <li><a href="#faq">FAQ</a></li>
-        <li><a href="../">Orbis Home</a></li>
-      </ul>
-    </nav>
-
-    <div class="header-actions">
-      <a class="lang-switch" href="../ar/clinic/" hreflang="ar" lang="ar" data-lang="ar">العربية</a>
-      <a class="btn btn-primary btn-sm" href="#demo">Book a demo</a>
-      <button class="burger" type="button" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open menu" data-open-label="Open menu" data-close-label="Close menu">
-        <svg aria-hidden="true"><use href="#i-menu"/></svg>
-      </button>
-    </div>
-  </div>
-
-  <div class="mobile-drawer" id="mobile-drawer" aria-label="Mobile menu">
-    <nav>
-      <a href="#intro-video">Introduction video</a>
-      <a href="#workflow">Clinic workflow</a>
-      <a href="#screenshots">Product screenshots</a>
-      <a href="#security">Privacy &amp; devices</a>
-      <a href="#pricing">Pricing</a>
-      <a href="#faq">FAQ</a>
-      <a href="../">Back to Orbis</a>
-    </nav>
-    <div class="drawer-cta">
-      <a class="btn btn-primary" href="#demo">Book a clinic demo</a>
+<header class="header">
+  <div class="wrap">
+    <div class="bar">
+      <a class="brand" href="#overview"><b>Orbis Clinic Suite</b><small>by Orbis Solutions</small></a>
+      <nav class="nav" aria-label="Page sections">
+        <ul>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#screenshots">Screens</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+      <a class="back" href="../">Orbis home <span class="arrow">→</span></a>
+      <a class="lang" href="../ar/clinic/" hreflang="ar" lang="ar">عربي</a>
+      <a class="btn btn-primary bar-cta" href="#demo">Book a demo</a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="drop" aria-label="Open menu"><span></span></button>
+      <div class="drop" id="drop">
+        <a href="#features">Features</a>
+        <a href="#screenshots">Screens</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <a href="../">Back to Orbis</a>
+        <a class="btn btn-primary" href="#demo">Book a demo</a>
+      </div>
     </div>
   </div>
 </header>
 
-<main id="main">
+<main>
   <!-- 1. Hero + Introduction Video -->
   <section class="hero" id="overview">
-    <div class="wrap hero-grid">
+    <div class="wrap">
       <div class="hero-copy">
-        <p class="kicker">Dental clinic management built for Egypt</p>
-        <h1>Run your dental clinic from reception and FDI charting to net profit</h1>
-        <p class="lede">Orbis Clinic Suite brings appointments, full patient visits, surface-level FDI dental charting, EGP billing, automatic supply stock and profit reports into one bilingual system synced across Windows PCs and Android tablets.</p>
+        <p class="eyebrow">Dental clinic management</p>
+        <h1>Run your dental clinic from reception to <span class="grad">finance &amp; stock.</span></h1>
+        <p class="lede">Orbis Clinic Suite combines role-based dashboards, patient files, conflict-free appointments, FDI dental &amp; periodontal charting, prescriptions, Egyptian billing, cash-basis finance and automatic inventory — in Arabic and English.</p>
         <div class="actions">
-          <a class="btn btn-primary" href="#demo">Book a live demo</a>
-          <a class="btn btn-secondary" href="#pricing">800 EGP / month</a>
+          <a class="btn btn-primary" href="#demo">Book a demo on WhatsApp</a>
+          <a class="btn btn-ghost" href="#pricing">800 EGP / month</a>
         </div>
-        <ul class="hero-meta">
+        <ul class="strip">
           <li><svg aria-hidden="true"><use href="#i-check"/></svg>English &amp; Arabic RTL</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Windows PC &amp; Android tablet sync</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Vodafone Cash &amp; InstaPay</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>5 database-enforced roles</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>4 roles (Admin, Doctor, Reception, Stock)</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Vodafone Cash, InstaPay &amp; insurance</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>4 accounts included</li>
         </ul>
       </div>
 
-      <!-- Introduction Video Slot (plays ../assets/video/clinic-intro.mp4 once added) -->
-      <div class="video-frame" id="intro-video">
-        <div class="video-stage" id="clinic-video-stage">
-          <div class="video-preview">
-            <img src="../assets/video/clinic-intro-poster.webp" alt="Orbis Clinic Suite introduction video" width="1280" height="720" fetchpriority="high" style="object-position:center">
-            <div class="video-overlay">
-              <button class="play-circle" type="button" id="intro-play-btn" aria-label="Play introduction video">
-                <svg aria-hidden="true"><use href="#i-play"/></svg>
-              </button>
-              <span class="video-badge">Watch 1-minute introduction</span>
-            </div>
+      <div class="video-box" id="intro-video">
+        <div class="frame">
+          <div class="frame-inner video-stage" id="clinic-video-stage">
+            <button type="button" class="video-poster" id="intro-play-btn" aria-label="Play Orbis Clinic Suite introduction video">
+              <img src="../assets/video/clinic-intro-poster.webp" alt="Orbis Clinic Suite introduction video" width="1280" height="720" fetchpriority="high">
+              <span class="video-scrim">
+                <span class="play-pill"><svg aria-hidden="true"><use href="#i-play"/></svg>Watch introduction</span>
+                <span class="video-dur">1:03</span>
+              </span>
+            </button>
           </div>
         </div>
-        <div class="video-bar">
-          <span><strong>Product overview</strong> — Reception, FDI charting, invoices &amp; profit reports</span>
-          <a href="#demo" style="color:var(--clinic);font-weight:600;text-decoration:none">Book a live walkthrough →</a>
-        </div>
+        <p class="video-cap">1-minute product introduction walking through how Orbis Clinic Suite runs inside a clinic.</p>
       </div>
     </div>
   </section>
 
-  <!-- 2. Workflow -->
-  <section id="workflow" class="alt">
+  <!-- 2. Features (Exact 10 modules from product spec) -->
+  <section id="features" class="alt">
     <div class="wrap">
-      <div class="section-head">
-        <p class="kicker">Daily clinic workflow</p>
-        <h2>Every step in the clinic connected in real time</h2>
-        <p class="lede">Instead of separate notebooks at reception, folders in the operatory and spreadsheets for accounting, every screen hands off cleanly to the next.</p>
+      <div class="head">
+        <p class="eyebrow">Full feature set</p>
+        <h2>Built around how Egyptian dental clinics actually work.</h2>
       </div>
-
-      <div class="workflow-list">
-        <article class="workflow-row">
-          <span class="workflow-num">01</span>
-          <h3>Reception, booking &amp; check-in</h3>
-          <p>Book appointments by doctor and visit type. As soon as reception checks a patient in, they appear straight away on the doctor's waiting list.</p>
+      <div class="cards three">
+        <article class="card">
+          <span class="ico"><svg aria-hidden="true"><use href="#i-chart"/></svg></span>
+          <h3>Role-based dashboards</h3>
+          <p><strong>Admin:</strong> today's numbers, month-over-month money, 12-month chart, cash/bank/receivables/insurance balances &amp; "Needs attention" list. <strong>Doctor:</strong> today's patients, live checked-in patient &amp; 7-day schedule. <strong>Reception:</strong> today's appointments &amp; quick actions — and practicing admins switch seamlessly between both views.</p>
         </article>
-
-        <article class="workflow-row">
-          <span class="workflow-num">02</span>
-          <h3>Chairside visit &amp; FDI dental chart</h3>
-          <p>Chart every tooth surface (mesial, distal, occlusal, buccal, lingual) for permanent and primary teeth, alongside medical history, treatment plans, prescriptions and X-rays on one unified screen.</p>
+        <article class="card">
+          <span class="ico"><svg aria-hidden="true"><use href="#i-people"/></svg></span>
+          <h3>Patient records</h3>
+          <p>Numbered file per patient with search by name, file number or phone. Personal &amp; medical info (allergies, medications, medical history), emergency contact, insurance, consent form, visit history and direct booking from the profile.</p>
         </article>
-
-        <article class="workflow-row">
-          <span class="workflow-num">03</span>
-          <h3>Local EGP billing &amp; automatic stock</h3>
-          <p>Accept Cash, Visa, Vodafone Cash, InstaPay and insurance with partial payments and an unpaid-balance tracker. Every logged procedure automatically deducts consumables from inventory.</p>
+        <article class="card">
+          <span class="ico"><svg aria-hidden="true"><use href="#i-cal"/></svg></span>
+          <h3>Appointments &amp; doctors</h3>
+          <p>Daily clinic schedule booking by doctor, duration, treatment type and chief complaint — prevents double-booking a doctor, supports check-in &amp; undo, visit completion, cancellation with reason, and doctor profiles.</p>
         </article>
-
-        <article class="workflow-row">
-          <span class="workflow-num">04</span>
-          <h3>True profit &amp; AI financial assistant</h3>
-          <p>Track revenue, expenses, cash in hand and 12-month trends by doctor, procedure or payment method — and ask the bilingual AI assistant questions directly against your clinic's real numbers.</p>
+        <article class="card">
+          <span class="ico"><svg aria-hidden="true"><use href="#i-tooth"/></svg></span>
+          <h3>Clinical file, FDI &amp; perio charts</h3>
+          <p>Adult &amp; pediatric FDI dental chart per tooth and surface with notes, periodontal chart (pocket depth &amp; bleeding), printable diagnosis &amp; treatment plans, X-rays and before/after photos — reception can upload radiographs for the doctor without being able to view them afterward.</p>
+        </article>
+        <article class="card">
+          <span class="ico"><svg aria-hidden="true"><use href="#i-doc"/></svg></span>
+          <h3>Prescriptions &amp; medicines</h3>
+          <p>Clinic medicine list with dosages and autocomplete, one-click suggested standard medications per procedure (added only when you click), patient allergy alerts (not drug-interaction checking), printable and saved to the patient's file.</p>
+        </article>
+        <article class="card">
+          <span class="ico"><svg aria-hidden="true"><use href="#i-cash"/></svg></span>
+          <h3>Invoices &amp; payments</h3>
+          <p>Treatment price list with linked consumables. Unpaid, partial or paid invoices across Cash, Visa, Vodafone Cash, InstaPay and insurance — with later collection, payment log, discount with reason, date filters and printing.</p>
+        </article>
+        <article class="card">
+          <span class="ico"><svg aria-hidden="true"><use href="#i-chart"/></svg></span>
+          <h3>Finance &amp; expenses (Admin)</h3>
+          <p>Preset or custom date ranges compared against the prior period, cash-basis income statement, collection rate, average invoice, expense ratio, collection days, income by doctor/procedure/payment method, receivables list and categorized expenses.</p>
+        </article>
+        <article class="card">
+          <span class="ico"><svg aria-hidden="true"><use href="#i-box"/></svg></span>
+          <h3>Inventory &amp; auto-deduction</h3>
+          <p>Items, quantities, unit cost and total stock valuation, low-stock alerts, and automatic consumable deduction tied to each visit invoice.</p>
+        </article>
+        <article class="card">
+          <span class="ico"><svg aria-hidden="true"><use href="#i-devices"/></svg></span>
+          <h3>Team &amp; clinic branding</h3>
+          <p>4 roles (Admin, Doctor, Reception, Inventory), edit/disable staff, seat counts and online presence. Your clinic's logo and name on the app and printouts (with Powered by Orbis), first-time setup checklist, Arabic &amp; English.</p>
         </article>
       </div>
+      <div class="after"><a class="btn btn-primary" href="#demo">See Orbis Clinic Suite on your workflow</a></div>
     </div>
   </section>
 
   <!-- 3. Screenshots -->
   <section id="screenshots">
     <div class="wrap">
-      <div class="section-head">
-        <p class="kicker">Inside the app</p>
-        <h2>Inspect the actual clinic screens</h2>
-        <p class="lede">Switch between screens and click any image to inspect it full size.</p>
+      <div class="head">
+        <p class="eyebrow">Screens</p>
+        <h2>Take a look inside the app.</h2>
       </div>
-
       <div data-gallery>
         <div class="tabs" role="tablist" aria-label="Orbis Clinic Suite screens">
-          <button class="tab" role="tab" id="etab-chart" aria-selected="true" aria-controls="eshot-panel" data-src="../assets/work/clinic-dental-chart.webp" data-w="1024" data-h="488" data-alt="Orbis Clinic Suite FDI dental chart" data-desc="FDI dental chart: restorative and periodontal charting for caries, fillings, crowns, root canals, missing teeth and implants.">FDI Dental Chart</button>
-          <button class="tab" role="tab" id="etab-patient" aria-selected="false" aria-controls="eshot-panel" data-src="../assets/work/clinic-patient.webp" data-w="1024" data-h="483" data-alt="Patient profile and medical history" data-desc="Patient profile: contact info, signed consent form, medical history, emergency contact and full appointment history.">Patient Profile</button>
-          <button class="tab" role="tab" id="etab-treat" aria-selected="false" aria-controls="eshot-panel" data-src="../assets/work/clinic-treatments.webp" data-w="1024" data-h="486" data-alt="Clinic treatments and EGP price list" data-desc="Treatments &amp; price list: coded Arabic/English procedures in EGP linked directly to inventory consumables.">Treatments &amp; Prices</button>
-          <button class="tab" role="tab" id="etab-dash" aria-selected="false" aria-controls="eshot-panel" data-src="../assets/work/clinic-dashboard.webp" data-w="1024" data-h="483" data-alt="Clinic dashboard and financial summary" data-desc="Clinic dashboard: onboarding checklist, today's appointments, waiting patients and monthly revenue vs expenses.">Dashboard</button>
+          <button class="tab" role="tab" id="tab-chart" aria-selected="true" aria-controls="shot-panel" data-src="../assets/work/clinic-dental-chart.webp" data-w="1024" data-h="488" data-alt="FDI dental chart" data-desc="Adult &amp; pediatric FDI dental chart per tooth and surface plus periodontal charting.">FDI Dental Chart</button>
+          <button class="tab" role="tab" id="tab-patient" aria-selected="false" aria-controls="shot-panel" tabindex="-1" data-src="../assets/work/clinic-patient.webp" data-w="1024" data-h="483" data-alt="Patient profile" data-desc="Patient profile: contact info, medical history &amp; allergies, signed consent, emergency contact and visit history.">Patient Profile</button>
+          <button class="tab" role="tab" id="tab-treat" aria-selected="false" aria-controls="shot-panel" tabindex="-1" data-src="../assets/work/clinic-treatments.webp" data-w="1024" data-h="486" data-alt="Treatments price list" data-desc="Treatments &amp; prices: coded Arabic/English procedures in EGP linked directly to inventory consumables.">Treatments &amp; Prices</button>
+          <button class="tab" role="tab" id="tab-dash" aria-selected="false" aria-controls="shot-panel" tabindex="-1" data-src="../assets/work/clinic-dashboard.webp" data-w="1024" data-h="483" data-alt="Clinic dashboard" data-desc="Admin dashboard: first-time setup checklist, today's overview and month-over-month financial summary.">Dashboard</button>
         </div>
-
-        <figure class="shot-frame" role="tabpanel" id="eshot-panel" aria-labelledby="etab-chart" style="margin:0">
-          <div class="shot-stage">
-            <img class="viewer-main" src="../assets/work/clinic-dental-chart.webp" alt="Orbis Clinic Suite FDI dental chart" width="1024" height="488" loading="lazy">
-          </div>
-          <figcaption class="shot-bar">
-            <span class="shot-caption">FDI dental chart: restorative and periodontal charting for caries, fillings, crowns, root canals, missing teeth and implants.</span>
-            <button class="zoom-btn" type="button" aria-label="View full size">
-              <svg aria-hidden="true"><use href="#i-expand"/></svg>Full size
-            </button>
-          </figcaption>
+        <figure class="shot" role="tabpanel" id="shot-panel" aria-labelledby="tab-chart">
+          <div class="frame"><div class="frame-inner"><img class="viewer-main" src="../assets/work/clinic-dental-chart.webp" alt="FDI dental chart" width="1024" height="488" loading="lazy"></div></div>
+          <figcaption>Adult &amp; pediatric FDI dental chart per tooth and surface plus periodontal charting.</figcaption>
         </figure>
+        <p class="zoom-note">Click any screenshot or expand button to inspect it full size.</p>
       </div>
     </div>
   </section>
 
-  <!-- 4. Security & Devices -->
-  <section id="security" class="alt">
+  <!-- 4. Security & Reliability -->
+  <section id="permissions" class="alt">
     <div class="wrap">
-      <div class="section-head">
-        <p class="kicker">Privacy &amp; architecture</p>
-        <h2>Patient privacy enforced at the database level</h2>
+      <div class="head">
+        <p class="eyebrow">Security &amp; reliability</p>
+        <h2>Isolated per clinic, resilient when connections drop.</h2>
       </div>
-      <div class="cards">
+      <div class="cards three">
         <article class="card">
-          <div class="card-top"><span class="ico-box"><svg aria-hidden="true"><use href="#i-people"/></svg></span></div>
-          <h3>5 database-enforced roles</h3>
-          <p>Each role gets its own dashboard. Reception cannot inspect finances or profit reports — enforced by the database itself, not just hidden UI buttons.</p>
+          <span class="ico"><svg aria-hidden="true"><use href="#i-lock"/></svg></span>
+          <h3>Clinic isolation &amp; database permissions</h3>
+          <p>Every clinic is strictly isolated with permissions enforced at the database level. Patient files and X-rays live in private storage, and reception cannot reopen uploaded radiographs.</p>
         </article>
         <article class="card">
-          <div class="card-top"><span class="ico-box"><svg aria-hidden="true"><use href="#i-lock"/></svg></span></div>
-          <h3>Private X-ray &amp; photo storage</h3>
-          <p>Every clinic's data and radiographs live in an isolated, private space. Prefer keeping X-rays stored strictly on the clinic's own computer? We can configure that.</p>
+          <span class="ico"><svg aria-hidden="true"><use href="#i-devices"/></svg></span>
+          <h3>Live sync &amp; local draft protection</h3>
+          <p>Real-time updates across devices, instant offline alert if internet drops, and unsaved notes stay safely stored as local drafts on the device.</p>
         </article>
         <article class="card">
-          <div class="card-top"><span class="ico-box"><svg aria-hidden="true"><use href="#i-devices"/></svg></span></div>
-          <h3>Windows PC + Android tablet sync</h3>
-          <p>Reception works on Windows while doctors chart chairside on Android tablets, with smooth in-app updates that never require reinstalling.</p>
+          <span class="ico"><svg aria-hidden="true"><use href="#i-people"/></svg></span>
+          <h3>Account &amp; session security</h3>
+          <p>Automatic lock after 30 minutes of inactivity, CAPTCHA protection, invite &amp; password reset by code, and user provisioning controlled strictly by you.</p>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- 5. Pricing (800 EGP + 150 EGP per extra user) -->
+  <!-- 5. Pricing -->
   <section id="pricing">
     <div class="wrap">
-      <div class="section-head">
-        <p class="kicker">Simple pricing</p>
-        <h2>One transparent plan in EGP</h2>
-        <p class="lede">Every feature is unlocked from day one — add extra user accounts only as your clinic team grows.</p>
+      <div class="head">
+        <p class="eyebrow">Pricing</p>
+        <h2>Simple, transparent pricing in EGP.</h2>
+        <p class="lede">Every feature unlocked from day one, with 4 core user accounts included.</p>
       </div>
 
-      <div class="clinic-pricing-grid">
+      <div class="pricing-grid">
         <article class="plan hot">
-          <div class="plan-head">
-            <h3>Clinic Plan</h3>
-            <span class="status-tag">All features included</span>
-          </div>
-          <p class="who">Complete clinic operations: FDI dental chart, appointments, billing, inventory, profit reports and AI financial assistant.</p>
+          <span class="tag">All features included</span>
+          <h3>Clinic Plan</h3>
+          <p class="who">Everything a dental clinic needs, in Arabic and English.</p>
           <p class="price"><b>800 EGP</b> <span>/ month</span></p>
-          <p class="seats">Includes 4 accounts: Admin + Reception + 2 Doctors · +150 EGP / mo per extra user</p>
+          <p class="seats">Includes 4 accounts: Admin + Reception + 2 Doctors<br><span class="small">+150 EGP / month per additional user</span></p>
 
-          <div class="calc-box" aria-label="Monthly subscription estimator">
+          <div class="calc" aria-label="Additional users estimator">
             <div class="calc-row">
-              <span><strong>Additional users</strong> (doctors / reception / assistants)</span>
+              <span>Additional users above the 4 included</span>
               <div class="stepper">
                 <button type="button" id="u-minus" aria-label="Decrease additional users">−</button>
                 <output id="u-count" for="u-minus u-plus">0</output>
@@ -367,173 +504,112 @@
               </div>
             </div>
             <div class="calc-total">
-              <span>Estimated monthly total</span>
+              <span class="small">Monthly total (<span id="u-seats">4</span> total accounts)</span>
               <strong id="u-total">800 EGP / mo</strong>
             </div>
           </div>
 
-          <a class="btn btn-primary" href="#demo" id="pricing-cta" style="margin-top:20px">Book a demo &amp; get started</a>
+          <a class="btn btn-primary" href="#demo" id="pricing-cta">Book a demo on WhatsApp</a>
         </article>
 
-        <div class="included-card">
-          <h3>Everything included in your subscription</h3>
+        <article class="plan">
+          <h3>Included in your subscription</h3>
           <ul>
-            <li><svg aria-hidden="true"><use href="#i-check"/></svg>FDI dental charting (adult &amp; pediatric) with X-ray &amp; photo archive</li>
-            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Unified patient file with printed treatment plans &amp; prescriptions</li>
-            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Doctor schedules, visit types &amp; live waiting-room check-in</li>
-            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Cash, Visa, Vodafone Cash, InstaPay, insurance &amp; partial balances</li>
-            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Automatic consumable stock deduction per procedure</li>
-            <li><svg aria-hidden="true"><use href="#i-check"/></svg>12-month profit analytics &amp; bilingual AI financial assistant</li>
-            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Arabic RTL &amp; English UI across Windows PCs and Android tablets</li>
-            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Structured onboarding video tutorials + ongoing WhatsApp support</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>4 core accounts: Admin + Reception + 2 Doctors</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>FDI dental chart (adult &amp; pediatric), periodontal chart, X-rays &amp; before/after photos</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Patient files, printable treatment plans &amp; prescriptions with allergy alerts</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Conflict-free scheduling &amp; instant check-in from reception to doctor</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Cash, Visa, Vodafone Cash, InstaPay &amp; insurance with partial balances</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Price list &amp; inventory with automatic consumable deduction per visit</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Cash-basis income statement, collection KPIs &amp; categorized expenses</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Your clinic logo on app &amp; printouts + full role training videos</li>
           </ul>
-          <p class="form-help" style="margin-top:auto">Running a multi-branch dental center? Message us for a multi-branch setup.</p>
-        </div>
+          <p class="small" style="margin-top:auto">Multiple branches? Reach out on WhatsApp for a multi-branch plan.</p>
+        </article>
       </div>
     </div>
   </section>
 
   <!-- 6. FAQ -->
   <section id="faq" class="alt">
-    <div class="wrap faq-layout">
-      <div class="faq-side">
-        <p class="kicker">FAQ</p>
-        <h2>Common questions from clinic owners</h2>
-        <p class="lede">Want to walk through a full patient visit live? Schedule a quick session with our team.</p>
-        <div class="actions">
-          <a class="btn btn-primary btn-sm" href="#demo">Book a live demo</a>
-        </div>
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">FAQ</p>
+        <h2>Common questions.</h2>
       </div>
-
-      <div class="faq-list">
-        <details>
-          <summary>Can doctors use an Android tablet next to the dental chair?</summary>
-          <p>Yes. Reception runs on Windows PC while doctors chart teeth, review X-rays and write prescriptions on Android tablets with real-time sync.</p>
-        </details>
-        <details>
-          <summary>How does pricing work when I add more doctors or receptionists?</summary>
-          <p>The base clinic subscription is 800 EGP/month and includes 4 accounts (Admin + Reception + 2 Doctors). Any additional user account is 150 EGP/month, and you can scale seats up or down whenever needed.</p>
-        </details>
-        <details>
-          <summary>Are patient records and X-rays private?</summary>
-          <p>Yes. Each clinic is completely isolated, permissions are enforced at the database layer, and X-rays can be stored either in private clinic cloud storage or strictly on-premise on your clinic PC.</p>
-        </details>
-        <details>
-          <summary>How does my staff learn to use the system?</summary>
-          <p>Every subscribing clinic receives access to our step-by-step tutorial videos covering every screen, plus direct onboarding and WhatsApp support.</p>
-        </details>
-        <details>
-          <summary>Does it support partial payments, Vodafone Cash and InstaPay?</summary>
-          <p>Yes. You can log partial installments, view an unpaid-balance report at any time, and break down revenue by Cash, Visa, Vodafone Cash, InstaPay or insurance.</p>
-        </details>
+      <div class="faq">
+        <details><summary>How many accounts are included in the 800 EGP plan?</summary><p>4 accounts are included: 1 Admin, 1 Receptionist, and 2 Doctors. Each additional user account is 150 EGP/month.</p></details>
+        <details><summary>Can doctors chart on an Android tablet next to the chair?</summary><p>Yes — reception works on Windows PC while doctors view the waiting list, chart teeth and issue prescriptions on Android tablets with instant sync.</p></details>
+        <details><summary>Does it support partial payments, Vodafone Cash and InstaPay?</summary><p>Yes, you can record partial installments, view unpaid balances and track totals per Egyptian payment method.</p></details>
+        <details><summary>How does my team learn the system?</summary><p>Every subscribing clinic receives access to our full role-by-role tutorial video library plus direct onboarding and WhatsApp support.</p></details>
+      </div>
+      <div class="faq-cta">
+        <p class="small">Have another question? Message us directly.</p>
+        <a class="btn btn-primary" href="#demo">Book a demo</a>
       </div>
     </div>
   </section>
 
-  <!-- 7. Demo Request -->
+  <!-- 7. Demo request -->
   <section id="demo">
     <div class="wrap">
-      <div class="contact-box">
-        <div>
-          <p class="kicker">Request a demo</p>
-          <h2>See Orbis Clinic Suite on your clinic's workflow</h2>
-          <p class="lede">Share a few quick details and we will open a ready-to-send WhatsApp message to book your online or in-clinic walkthrough.</p>
-          <dl class="contact-meta">
-            <div>
-              <dt>Call / WhatsApp</dt>
-              <dd><a href="tel:+201100795310" dir="ltr">+20 110 079 5310</a></dd>
-            </div>
-            <div>
-              <dt>Direct WhatsApp</dt>
-              <dd><a href="https://wa.me/201100795310" target="_blank" rel="noopener">wa.me/201100795310</a></dd>
-            </div>
+      <div class="demo">
+        <div class="demo-copy">
+          <p class="eyebrow">Book a demo</p>
+          <h2>Let us walk you through Orbis Clinic Suite live.</h2>
+          <p class="lede">Send your details via WhatsApp and we will schedule a quick online or in-clinic walkthrough.</p>
+          <dl>
+            <dt>Call / WhatsApp</dt>
+            <dd><a href="tel:+201100795310" dir="ltr">+20 110 079 5310</a></dd>
           </dl>
         </div>
-
-        <form class="form-grid" id="clinic-demo-form" novalidate>
-          <div class="form-row">
-            <div class="field">
-              <label for="c-name">Doctor / Manager name <span class="req" aria-hidden="true">*</span></label>
-              <input type="text" id="c-name" required autocomplete="name" aria-describedby="c-name-err">
-              <p class="field-error" id="c-name-err"></p>
-            </div>
-            <div class="field">
-              <label for="c-clinic">Clinic name <span class="opt">(optional)</span></label>
-              <input type="text" id="c-clinic" autocomplete="organization">
-            </div>
+        <form id="demo-form" novalidate>
+          <div class="field">
+            <label for="d-name">Doctor / Manager name <span class="req" aria-hidden="true">*</span></label>
+            <input type="text" id="d-name" autocomplete="name" required aria-describedby="d-name-err">
+            <p class="error" id="d-name-err"></p>
           </div>
-
-          <div class="form-row">
-            <div class="field">
-              <label for="c-users">Additional users <span class="opt">(optional)</span></label>
-              <input type="text" id="c-users" inputmode="numeric" placeholder="e.g. 2" aria-describedby="c-users-err">
-              <p class="field-error" id="c-users-err"></p>
-            </div>
-            <div class="field">
-              <label for="c-city">City / Area <span class="opt">(optional)</span></label>
-              <input type="text" id="c-city" placeholder="Cairo, Giza, Alexandria...">
-            </div>
+          <div class="field">
+            <label for="d-clinic">Clinic name <span class="opt">(optional)</span></label>
+            <input type="text" id="d-clinic" autocomplete="organization">
           </div>
-
-          <fieldset id="c-method">
+          <div class="field">
+            <label for="d-extra">Additional users above 4 <span class="opt">(optional)</span></label>
+            <input type="text" id="d-extra" inputmode="numeric" autocomplete="off" placeholder="0" aria-describedby="d-extra-err">
+            <p class="error" id="d-extra-err"></p>
+          </div>
+          <fieldset id="d-method">
             <legend>Preferred walkthrough <span class="req" aria-hidden="true">*</span></legend>
             <div class="choices">
               <label class="choice"><input type="radio" name="method" value="Online demo" checked><span>Online demo</span></label>
               <label class="choice"><input type="radio" name="method" value="In-clinic visit by appointment"><span>In-clinic visit</span></label>
             </div>
           </fieldset>
-
-          <div>
-            <button class="btn btn-primary" type="submit">Open WhatsApp to request demo</button>
-          </div>
-          <p class="form-help">Opens a pre-filled WhatsApp message you review and send directly to our team.</p>
-          <p class="form-status" id="c-status" role="status" aria-live="polite"></p>
+          <button class="btn btn-primary" type="submit">Book demo on WhatsApp</button>
+          <p class="form-help">Opens a pre-filled WhatsApp message you review and send directly.</p>
+          <p class="status" id="d-status" role="status" aria-live="polite"></p>
         </form>
       </div>
     </div>
   </section>
 </main>
 
-<footer class="site-footer">
+<footer>
   <div class="wrap">
-    <div class="foot-grid">
-      <div class="foot-brand">
-        <a class="brand" href="#main">
-          <img src="../assets/logo.png" alt="Orbis" width="28" height="28">
-          <span class="brand-name">Orbis Clinic Suite</span>
-        </a>
-        <p>Dental clinic management software built for Egypt — by Orbis Software Solution and Technology.</p>
-      </div>
-      <div class="foot-col">
-        <h4>Clinic Suite</h4>
-        <ul>
-          <li><a href="#intro-video">Introduction video</a></li>
-          <li><a href="#workflow">Workflow</a></li>
-          <li><a href="#screenshots">Screenshots</a></li>
-          <li><a href="#pricing">Pricing</a></li>
-        </ul>
-      </div>
-      <div class="foot-col">
-        <h4>Orbis Products</h4>
-        <ul>
-          <li><a href="../">Orbis Homepage</a></li>
-          <li><a href="../ar/grantira/" hreflang="ar">Grantira (Arabic)</a></li>
-          <li><a href="../#barber">Orbis Barbershop</a></li>
-        </ul>
-      </div>
-      <div class="foot-col">
-        <h4>Contact &amp; Language</h4>
-        <ul>
-          <li><a href="tel:+201100795310" dir="ltr">+20 110 079 5310</a></li>
-          <li><a href="https://wa.me/201100795310" target="_blank" rel="noopener">WhatsApp</a></li>
-          <li><a href="../ar/clinic/" hreflang="ar" lang="ar" data-lang="ar">النسخة العربية</a></li>
-        </ul>
-      </div>
+    <div class="foot">
+      <div><b>Orbis Clinic Suite — by Orbis Solutions</b><p>Dental clinic management software built for Egypt.</p></div>
+      <ul>
+        <li><a href="../">Orbis home</a></li>
+        <li><a href="../ar/clinic/" hreflang="ar" lang="ar">النسخة العربية</a></li>
+        <li><a href="../ar/grantira/" hreflang="ar">Grantira (AR)</a></li>
+      </ul>
+      <ul>
+        <li><a href="tel:+201100795310" dir="ltr">+20 110 079 5310</a></li>
+        <li><a href="https://wa.me/201100795310" target="_blank" rel="noopener">WhatsApp</a></li>
+        <li><a href="#demo">Book a demo</a></li>
+      </ul>
     </div>
-    <div class="foot-base">
-      <span>© <span id="year">2026</span> Orbis Software Solution and Technology</span>
-      <span dir="ltr">+20 110 079 5310</span>
-    </div>
+    <p class="foot-base">© <span id="year">2026</span> Orbis Software Solution and Technology</p>
   </div>
 </footer>
 
@@ -541,108 +617,168 @@
   <a class="btn btn-primary" href="#demo">Book a Clinic Suite demo</a>
 </div>
 
-<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Full-size screenshot">
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Full-size screenshot" data-open-label="View full size">
   <button class="lb-btn lb-close" type="button" aria-label="Close">&times;</button>
-  <button class="lb-btn lb-prev" type="button" aria-label="Previous screenshot">&lsaquo;</button>
-  <figure><img alt=""><figcaption></figcaption></figure>
-  <button class="lb-btn lb-next" type="button" aria-label="Next screenshot">&rsaquo;</button>
+  <button class="lb-btn lb-prev" type="button" aria-label="Previous screen">&lsaquo;</button>
+  <figure style="margin:0;display:grid;gap:10px;justify-items:center;min-width:0"><img alt=""><figcaption></figcaption></figure>
+  <button class="lb-btn lb-next" type="button" aria-label="Next screen">&rsaquo;</button>
 </div>
 
-<script src="../assets/js/orbis.js"></script>
 <script>
+document.getElementById('year').textContent = new Date().getFullYear();
+
 (function () {
-  /* Intro video launcher — plays ../assets/video/clinic-intro.mp4 once added */
-  var playBtn = document.getElementById('intro-play-btn');
-  var videoStage = document.getElementById('clinic-video-stage');
-  var introSrc = '../assets/video/clinic-intro.mp4';
-  if (playBtn && videoStage) {
-    playBtn.addEventListener('click', function () {
-      var video = document.createElement('video');
-      video.controls = true;
-      video.autoplay = true;
-      video.playsInline = true;
-      video.poster = '../assets/video/clinic-intro-poster.webp';
-      var source = document.createElement('source');
-      source.src = introSrc;
-      source.type = 'video/mp4';
-      video.appendChild(source);
-      video.addEventListener('error', function () {
-        videoStage.innerHTML = '<div style="height:100%;display:grid;place-items:center;padding:24px;text-align:center;color:#fff;background:#121b22"><div><p style="font-weight:600;margin-bottom:8px">The introduction video is being uploaded shortly.</p><a class="btn btn-primary btn-sm" href="#demo">Book a live WhatsApp demo</a></div></div>';
-      }, true);
-      videoStage.innerHTML = '';
-      videoStage.appendChild(video);
-    });
+  var burger = document.querySelector('.burger');
+  var drop = document.getElementById('drop');
+  function set(on) {
+    drop.classList.toggle('open', on);
+    burger.setAttribute('aria-expanded', String(on));
+    burger.setAttribute('aria-label', on ? 'Close menu' : 'Open menu');
   }
+  burger.addEventListener('click', function () { set(!drop.classList.contains('open')); });
+  drop.addEventListener('click', function (e) { if (e.target.closest('a')) set(false); });
+  document.addEventListener('click', function (e) { if (drop.classList.contains('open') && !e.target.closest('.bar')) set(false); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && drop.classList.contains('open')) { set(false); burger.focus(); } });
+})();
 
-  /* Interactive pricing calculator (800 EGP + 150 EGP per extra user) */
-  var BASE = 800, EXTRA = 150, extraUsers = 0;
+(function () {
+  var btn = document.getElementById('intro-play-btn');
+  var stage = document.getElementById('clinic-video-stage');
+  if (!btn || !stage) return;
+  btn.addEventListener('click', function () {
+    var v = document.createElement('video');
+    v.controls = true; v.autoplay = true; v.playsInline = true;
+    v.poster = '../assets/video/clinic-intro-poster.webp';
+    var s = document.createElement('source'); s.src = '../assets/video/clinic-intro.mp4'; s.type = 'video/mp4';
+    v.appendChild(s); stage.innerHTML = ''; stage.appendChild(v);
+  });
+})();
+
+(function () {
+  var BASE = 800, EXTRA = 150, BASE_SEATS = 4, extra = 0;
   var countEl = document.getElementById('u-count');
+  var seatsEl = document.getElementById('u-seats');
   var totalEl = document.getElementById('u-total');
-  var usersField = document.getElementById('c-users');
-  function renderPrice() {
-    countEl.textContent = String(extraUsers);
-    totalEl.textContent = (BASE + extraUsers * EXTRA).toLocaleString('en-US') + ' EGP / mo';
+  var fieldEl = document.getElementById('d-extra');
+  function render() {
+    countEl.textContent = String(extra);
+    seatsEl.textContent = String(BASE_SEATS + extra);
+    totalEl.textContent = (BASE + extra * EXTRA).toLocaleString('en-US') + ' EGP / mo';
   }
-  document.getElementById('u-minus').addEventListener('click', function () {
-    if (extraUsers > 0) { extraUsers--; renderPrice(); }
-  });
-  document.getElementById('u-plus').addEventListener('click', function () {
-    if (extraUsers < 30) { extraUsers++; renderPrice(); }
-  });
-  document.getElementById('pricing-cta').addEventListener('click', function () {
-    if (extraUsers > 0 && usersField) usersField.value = String(extraUsers);
-  });
+  document.getElementById('u-minus').addEventListener('click', function () { if (extra > 0) { extra--; render(); } });
+  document.getElementById('u-plus').addEventListener('click', function () { if (extra < 30) { extra++; render(); } });
+  document.getElementById('pricing-cta').addEventListener('click', function () { if (extra > 0) fieldEl.value = String(extra); });
+})();
 
-  /* WhatsApp demo form */
-  var form = document.getElementById('clinic-demo-form');
-  var nameEl = document.getElementById('c-name');
-  var clinicEl = document.getElementById('c-clinic');
-  var cityEl = document.getElementById('c-city');
-  var statusEl = document.getElementById('c-status');
+(function () {
+  var bar = document.getElementById('sticky-cta');
+  if (!('IntersectionObserver' in window)) return;
+  new IntersectionObserver(function (entries) {
+    entries.forEach(function (en) { bar.classList.toggle('hide', en.isIntersecting); });
+  }, { threshold: 0.15 }).observe(document.getElementById('demo'));
+})();
 
-  nameEl.addEventListener('input', function () {
-    if (nameEl.value.trim()) {
-      document.getElementById('c-name-err').textContent = '';
-      nameEl.removeAttribute('aria-invalid');
+(function () {
+  var g = document.querySelector('[data-gallery]');
+  var img = g.querySelector('.viewer-main');
+  var cap = g.querySelector('.shot figcaption');
+  var panel = document.getElementById('shot-panel');
+  var tabs = Array.prototype.slice.call(g.querySelectorAll('.tab'));
+  function select(t, focus) {
+    tabs.forEach(function (o) { var on = o === t; o.setAttribute('aria-selected', String(on)); o.tabIndex = on ? 0 : -1; });
+    panel.setAttribute('aria-labelledby', t.id);
+    cap.textContent = t.dataset.desc;
+    if (focus) t.focus();
+    if (img.getAttribute('src') === t.dataset.src) return;
+    img.style.opacity = '0.2';
+    var next = new Image();
+    next.onload = next.onerror = function () { if (t.getAttribute('aria-selected') !== 'true') return; img.src = t.dataset.src; img.alt = t.dataset.alt; img.width = t.dataset.w; img.height = t.dataset.h; img.style.opacity = '1'; };
+    next.src = t.dataset.src;
+  }
+  tabs.forEach(function (t, i) {
+    t.addEventListener('click', function () { select(t, false); });
+    t.addEventListener('keydown', function (e) {
+      var j = null;
+      if (e.key === 'ArrowRight') j = i + 1;
+      else if (e.key === 'ArrowLeft') j = i - 1;
+      else if (e.key === 'Home') j = 0;
+      else if (e.key === 'End') j = tabs.length - 1;
+      if (j === null) return;
+      e.preventDefault();
+      select(tabs[(j + tabs.length) % tabs.length], true);
+    });
+  });
+})();
+
+(function () {
+  var lb = document.getElementById('lightbox');
+  var big = lb.querySelector('img'), cap = lb.querySelector('figcaption');
+  var set = [], idx = 0, opener = null;
+  var icon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>';
+  function screensFor(img) {
+    var g = img.closest('[data-gallery]');
+    if (g) {
+      var tabs = Array.prototype.slice.call(g.querySelectorAll('.tab'));
+      return { list: tabs.map(function (t) { return { src: t.dataset.src, alt: t.dataset.desc }; }), at: Math.max(0, tabs.findIndex(function (t) { return t.dataset.src === img.getAttribute('src'); })) };
     }
+    return { list: [{ src: img.getAttribute('src'), alt: img.alt }], at: 0 };
+  }
+  function show(i) {
+    idx = (i + set.length) % set.length;
+    big.src = set[idx].src; big.alt = set[idx].alt; cap.textContent = set[idx].alt + (set.length > 1 ? '  ·  ' + (idx + 1) + ' / ' + set.length : '');
+  }
+  function open(img) {
+    var s = screensFor(img); set = s.list; opener = document.activeElement;
+    lb.classList.toggle('single', set.length < 2); show(s.at);
+    lb.classList.add('open'); document.body.classList.add('lb-open'); lb.querySelector('.lb-close').focus();
+  }
+  function close() { lb.classList.remove('open'); document.body.classList.remove('lb-open'); if (opener && opener.focus) opener.focus(); }
+  document.querySelectorAll('[data-gallery] .frame-inner img').forEach(function (img) {
+    img.classList.add('zoomable'); img.addEventListener('click', function () { open(img); });
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'zoom-hint'; b.innerHTML = icon;
+    b.setAttribute('aria-label', lb.dataset.openLabel); b.addEventListener('click', function () { open(img); });
+    img.parentNode.appendChild(b);
   });
-  usersField.addEventListener('input', function () {
-    document.getElementById('c-users-err').textContent = '';
-    usersField.removeAttribute('aria-invalid');
+  lb.querySelector('.lb-close').addEventListener('click', close);
+  lb.querySelector('.lb-prev').addEventListener('click', function () { show(idx - 1); });
+  lb.querySelector('.lb-next').addEventListener('click', function () { show(idx + 1); });
+  lb.addEventListener('click', function (e) { if (e.target === lb || e.target.tagName === 'FIGURE') close(); });
+  document.addEventListener('keydown', function (e) {
+    if (!lb.classList.contains('open')) return;
+    if (e.key === 'Escape') close(); else if (e.key === 'ArrowRight') show(idx + 1); else if (e.key === 'ArrowLeft') show(idx - 1);
   });
+})();
 
+(function () {
+  var form = document.getElementById('demo-form');
+  var name = document.getElementById('d-name');
+  var clinic = document.getElementById('d-clinic');
+  var extra = document.getElementById('d-extra');
+  var status = document.getElementById('d-status');
+  function digits(s) { return s.replace(/[٠-٩]/g, function (d) { return String(d.charCodeAt(0) - 0x660); }).replace(/[۰-۹]/g, function (d) { return String(d.charCodeAt(0) - 0x6F0); }).trim(); }
+  function setErr(el, id, msg) { document.getElementById(id).textContent = msg; if (msg) el.setAttribute('aria-invalid', 'true'); else el.removeAttribute('aria-invalid'); return !msg; }
+  form.addEventListener('input', function (e) {
+    if (e.target === name && name.value.trim()) setErr(name, 'd-name-err', '');
+    if (e.target === extra) setErr(extra, 'd-extra-err', '');
+  });
   form.addEventListener('submit', function (e) {
     e.preventDefault();
-    var name = nameEl.value.trim();
-    var usersVal = window.orbisNormalizeDigits(usersField.value);
-    var methodRadio = form.querySelector('input[name="method"]:checked');
-    var ok = true;
-
-    if (!name) {
-      document.getElementById('c-name-err').textContent = 'Please enter your name.';
-      nameEl.setAttribute('aria-invalid', 'true');
-      nameEl.focus();
-      ok = false;
-    }
-    if (usersVal && !(/^\d{1,3}$/.test(usersVal))) {
-      document.getElementById('c-users-err').textContent = 'Enter a valid number or leave blank.';
-      usersField.setAttribute('aria-invalid', 'true');
-      if (ok) usersField.focus();
-      ok = false;
-    }
-    if (!ok) return;
-
-    var lines = ['Hello Orbis, I would like to book a demo for Orbis Clinic Suite.', 'Name: ' + name];
-    if (clinicEl.value.trim()) lines.push('Clinic: ' + clinicEl.value.trim());
-    if (cityEl.value.trim()) lines.push('City: ' + cityEl.value.trim());
-    if (usersVal) lines.push('Expected additional users: ' + usersVal + ' (Est. ' + (BASE + Number(usersVal) * EXTRA) + ' EGP/mo)');
-    if (methodRadio) lines.push('Walkthrough: ' + methodRadio.value);
-    lines.push('Source: Clinic Suite page (EN)');
-
+    var exVal = digits(extra.value);
+    var ok = [
+      setErr(name, 'd-name-err', name.value.trim() ? '' : 'Please enter your name.'),
+      setErr(extra, 'd-extra-err', !exVal || /^\d{1,3}$/.test(exVal) ? '' : 'Enter a valid number or leave blank.')
+    ];
+    if (ok.indexOf(false) !== -1) { [name, extra][ok.indexOf(false)].focus(); return; }
+    var method = (form.querySelector('input[name="method"]:checked') || {}).value || 'Online demo';
+    var lines = ['Hello Orbis, I would like to book a demo for Orbis Clinic Suite.', 'Name: ' + name.value.trim()];
+    if (clinic.value.trim()) lines.push('Clinic: ' + clinic.value.trim());
+    if (exVal && Number(exVal) > 0) lines.push('Additional users: ' + exVal + ' (Est. ' + (800 + Number(exVal) * 150) + ' EGP/mo)');
+    lines.push('Walkthrough: ' + method);
+    lines.push('Source: Orbis Clinic Suite page (EN)');
     var url = 'https://wa.me/201100795310?text=' + encodeURIComponent(lines.join('\n'));
     window.open(url, '_blank', 'noopener');
-    statusEl.innerHTML = 'WhatsApp opened with your message ready. If it did not open, <a target="_blank" rel="noopener">click here</a>.';
-    statusEl.querySelector('a').href = url;
+    status.innerHTML = 'WhatsApp opened with your message ready. If nothing happened, <a target="_blank" rel="noopener">click here</a>.';
+    status.querySelector('a').href = url;
   });
 })();
 </script>

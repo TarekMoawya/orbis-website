@@ -1,135 +1,38 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>نظام أوربيس للعيادات (Orbis Clinic Suite) — إدارة عيادات الأسنان في مصر</title>
-<meta name="description" content="نظام متكامل لإدارة عيادات الأسنان: مخطط أسنان رقمي FDI، حجوزات وانتظار، فواتير بفودافون كاش وإنستاباي، مخزن تلقائي، ومساعد مالي ذكي — بـ 800 جنيه شهرياً.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Orbis Clinic Suite | برنامج إدارة عيادات الأسنان في مصر — Orbis</title>
+<meta name="description" content="نظام متكامل لإدارة عيادات الأسنان في مصر: مخطط أسنان رقمي FDI، حجوزات وانتظار، فواتير بفودافون كاش وإنستاباي، مخزن تلقائي ومساعد مالي ذكي — 800 جنيه شهريًا شاملة 4 حسابات.">
 <link rel="canonical" href="https://orbissolutionscom.org/ar/clinic/">
 <link rel="alternate" hreflang="ar" href="https://orbissolutionscom.org/ar/clinic/">
 <link rel="alternate" hreflang="en" href="https://orbissolutionscom.org/clinic/">
 <link rel="alternate" hreflang="x-default" href="https://orbissolutionscom.org/clinic/">
-
+<meta name="theme-color" content="#06141c">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Orbis Clinic Suite — من Orbis Solutions">
-<meta property="og:title" content="نظام أوربيس للعيادات — إدارة عيادات الأسنان من الاستقبال للربح الصافي">
-<meta property="og:description" content="مخطط أسنان رقمي FDI، ملف المريض في شاشة واحدة، فواتير بفودافون كاش وإنستاباي، مخزن تلقائي وتقارير ربح — 800 ج.م / شهر و150 ج.م لكل مستخدم إضافي.">
-<meta property="og:url" content="https://orbissolutionscom.org/ar/clinic/">
-<meta property="og:image" content="https://orbissolutionscom.org/assets/work/clinic-dental-chart.webp">
 <meta property="og:locale" content="ar_EG">
-<meta property="og:locale:alternate" content="en_US">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="نظام أوربيس للعيادات — إدارة عيادات الأسنان في مصر">
-<meta name="twitter:description" content="مخطط أسنان رقمي، حجوزات، مخزن تلقائي وتقارير أرباح — بـ 800 جنيه شهرياً.">
-<meta name="twitter:image" content="https://orbissolutionscom.org/assets/work/clinic-dental-chart.webp">
-
+<meta property="og:site_name" content="Orbis Solutions">
+<meta property="og:url" content="https://orbissolutionscom.org/ar/clinic/">
+<meta property="og:title" content="Orbis Clinic Suite | برنامج إدارة عيادات الأسنان في مصر">
+<meta property="og:description" content="مخطط أسنان رقمي FDI، ملف المريض في شاشة واحدة، فواتير بفودافون كاش وإنستاباي، مخزن تلقائي وتقارير ربح — 800 ج.م / شهر (4 حسابات) و150 ج.م لأي مستخدم إضافي.">
+<meta property="og:image" content="https://orbissolutionscom.org/assets/work/clinic-dental-chart.webp">
 <link rel="icon" type="image/png" href="../../assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../assets/css/orbis.css">
-<style>
-  .clinic-pricing-grid {
-    display: grid;
-    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
-    gap: 24px;
-    align-items: stretch;
-  }
-  .calc-box {
-    margin-top: 18px;
-    padding: 18px;
-    border-radius: var(--r-md);
-    background: var(--surface-subtle);
-    border: 1px solid var(--line);
-    display: grid;
-    gap: 14px;
-  }
-  .calc-row {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: space-between;
-    gap: 12px;
-  }
-  .stepper {
-    display: inline-flex;
-    align-items: center;
-    border: 1px solid var(--line-strong);
-    border-radius: var(--r-sm);
-    background: var(--surface);
-    overflow: hidden;
-  }
-  .stepper button {
-    width: 38px;
-    height: 38px;
-    border: 0;
-    background: transparent;
-    font-size: 18px;
-    font-weight: 700;
-    color: var(--ink);
-  }
-  .stepper button:hover { background: var(--bg); }
-  .stepper output {
-    min-width: 44px;
-    text-align: center;
-    font-weight: 700;
-    font-size: 16px;
-  }
-  .calc-total {
-    padding-top: 12px;
-    border-top: 1px solid var(--line);
-    display: flex;
-    align-items: baseline;
-    justify-content: space-between;
-    gap: 12px;
-  }
-  .calc-total strong {
-    font-size: 1.55rem;
-    color: var(--clinic);
-  }
-  .included-card {
-    background: var(--surface);
-    border: 1px solid var(--line);
-    border-radius: var(--r-lg);
-    padding: 28px 24px;
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
-  }
-  .included-card ul {
-    list-style: none;
-    margin: 0;
-    padding: 0;
-    display: grid;
-    gap: 11px;
-  }
-  .included-card li {
-    display: flex;
-    align-items: flex-start;
-    gap: 9px;
-    font-size: 14.5px;
-    color: var(--ink-2);
-  }
-  .included-card li svg {
-    width: 16px;
-    height: 16px;
-    color: var(--teal);
-    flex-shrink: 0;
-    margin-top: 4px;
-  }
-  @media (max-width: 860px) {
-    .clinic-pricing-grid { grid-template-columns: 1fr; }
-  }
-</style>
-
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   "name": "Orbis Clinic Suite",
+  "alternateName": "نظام أوربيس للعيادات",
+  "description": "برنامج متكامل لإدارة عيادات الأسنان في مصر: مخطط أسنان رقمي FDI، حجوزات وانتظار، فواتير بطرق الدفع المصرية، مخزن تلقائي وتقارير أرباح.",
   "applicationCategory": "MedicalApplication",
   "operatingSystem": "Windows, Android",
   "inLanguage": ["ar", "en"],
+  "url": "https://orbissolutionscom.org/ar/clinic/",
+  "image": "https://orbissolutionscom.org/assets/work/clinic-dental-chart.webp",
   "offers": {
     "@type": "Offer",
     "priceCurrency": "EGP",
@@ -143,228 +46,474 @@
   }
 }
 </script>
+<style>
+:root {
+  --bg: #06141c;
+  --bg-2: #0a1e29;
+  --panel: #0d2633;
+  --ink: #eaf4f7;
+  --muted: #9db4be;
+  --line: #17333f;
+  --blue: #2f7bff;
+  --teal: #19d3c0;
+  --danger: #ff8a8a;
+  --on-accent: #04121a;
+  --font: "IBM Plex Sans Arabic", "Segoe UI", Tahoma, system-ui, sans-serif;
+  --latin: "Unbounded", "Arial Black", system-ui, sans-serif;
+  --r: 16px;
+  --max: 1180px;
+  --head: 84px;
+  --ease: cubic-bezier(.2, .8, .2, 1);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: var(--head); }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 400 1.0625rem/1.75 var(--font); -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+img, video { max-width: 100%; display: block; }
+a { color: inherit; }
+button, input, select { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--teal); outline-offset: 3px; border-radius: 6px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition: none !important; animation: none !important; } }
+
+.wrap { max-width: var(--max); margin-inline: auto; padding-inline: 16px; }
+@media (min-width: 600px) { .wrap { padding-inline: 24px; } }
+h1, h2, h3 { font-weight: 700; line-height: 1.35; margin: 0; text-wrap: balance; }
+h1 { font-size: clamp(1.9rem, 5.6vw, 3.35rem); }
+h2 { font-size: clamp(1.5rem, 4.2vw, 2.4rem); }
+h3 { font-size: 1.12rem; }
+p { margin: 0; }
+.eyebrow { font-weight: 600; font-size: .9rem; color: var(--teal); }
+.lede { color: var(--muted); font-size: 1.1rem; max-width: 62ch; }
+.grad { background: linear-gradient(270deg, var(--blue), var(--teal)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.small { color: var(--muted); font-size: .92rem; }
+.latin { font-family: var(--latin); font-size: .85em; direction: ltr; unicode-bidi: isolate; }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 46px; padding: 12px 22px; border-radius: 999px; font-weight: 600; font-size: .98rem; line-height: 1.3; text-decoration: none; text-align: center; border: 1px solid transparent; cursor: pointer; transition: transform .2s var(--ease), background .2s, border-color .2s; }
+.btn:hover { transform: translateY(-1px); }
+.btn-primary { background: var(--teal); color: var(--on-accent); }
+.btn-primary:hover { background: color-mix(in srgb, var(--teal) 85%, white); }
+.btn-ghost { border-color: var(--line); background: color-mix(in srgb, var(--panel) 60%, transparent); }
+.btn-ghost:hover { border-color: var(--muted); }
+.arrow { transition: transform .2s var(--ease); }
+a:hover > .arrow { transform: translateX(-3px); }
+
+/* ---------- Header (exact Orbis/Grantira dark pill bar) ---------- */
+.header { position: sticky; top: 0; z-index: 50; padding-top: calc(env(safe-area-inset-top, 0px) + 10px); }
+.bar { position: relative; display: flex; align-items: center; gap: 10px; padding: 8px 14px 8px 8px; border: 1px solid var(--line); border-radius: 999px; background: color-mix(in srgb, var(--bg-2) 86%, transparent); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); }
+.brand { display: grid; text-decoration: none; line-height: 1.2; margin-inline-end: auto; min-width: 0; }
+.brand b { font-size: 1.12rem; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.brand small { color: var(--muted); font-size: .78rem; white-space: nowrap; }
+.brand small span { font-family: var(--latin); font-size: .68rem; }
+.nav { display: none; }
+.nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 2px; }
+.nav a { display: block; padding: 9px 12px; border-radius: 999px; color: var(--muted); text-decoration: none; font-weight: 500; font-size: .93rem; white-space: nowrap; }
+.nav a:hover { color: var(--ink); background: var(--panel); }
+.back { display: none; color: var(--muted); font-size: .86rem; text-decoration: none; white-space: nowrap; }
+.back:hover { color: var(--ink); }
+.lang { padding: 7px 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); text-decoration: none; font-size: .84rem; font-weight: 600; white-space: nowrap; }
+.lang:hover { border-color: var(--teal); }
+.bar .btn { min-height: 42px; padding: 10px 18px; font-size: .92rem; white-space: nowrap; }
+.bar-cta { display: none; }
+.burger { width: 42px; height: 42px; border-radius: 50%; border: 1px solid var(--line); background: var(--panel); cursor: pointer; display: grid; place-items: center; flex: none; }
+.burger span { display: block; width: 16px; height: 2px; background: var(--ink); border-radius: 2px; position: relative; transition: background .2s; }
+.burger span::before, .burger span::after { content: ""; position: absolute; left: 0; width: 16px; height: 2px; background: var(--ink); border-radius: 2px; transition: transform .3s var(--ease); }
+.burger span::before { top: -5px; } .burger span::after { top: 5px; }
+.burger[aria-expanded="true"] span { background: transparent; }
+.burger[aria-expanded="true"] span::before { transform: translateY(5px) rotate(45deg); }
+.burger[aria-expanded="true"] span::after { transform: translateY(-5px) rotate(-45deg); }
+.drop { position: absolute; inset-inline: 0; top: calc(100% + 8px); display: none; gap: 4px; padding: 12px; border: 1px solid var(--line); border-radius: 20px; background: var(--bg-2); box-shadow: 0 30px 60px -30px #000; }
+.drop.open { display: grid; }
+.drop a:not(.btn) { padding: 12px; border-radius: 12px; text-decoration: none; font-weight: 500; }
+.drop a:not(.btn):hover { background: var(--panel); }
+.drop .btn { margin-top: 6px; }
+@media (min-width: 520px) { .bar-cta { display: inline-flex; } }
+@media (min-width: 1020px) {
+  .nav, .back { display: block; }
+  .burger, .drop, .drop.open { display: none; }
+}
+
+/* ---------- Sections ---------- */
+section { padding-block: clamp(56px, 9vw, 108px); }
+.alt { background: var(--bg-2); border-block: 1px solid var(--line); }
+.head { display: grid; gap: 12px; max-width: 760px; margin-bottom: clamp(28px, 5vw, 44px); }
+.after { margin-top: 32px; }
+
+/* ---------- Hero & Intro Video ---------- */
+.hero { position: relative; padding-top: clamp(36px, 7vw, 76px); overflow: hidden; }
+.hero::before { content: ""; position: absolute; inset: -30% -20% auto; height: 760px; background: radial-gradient(closest-side at 50% 30%, color-mix(in srgb, var(--blue) 24%, transparent), transparent 70%), radial-gradient(closest-side at 30% 50%, color-mix(in srgb, var(--teal) 16%, transparent), transparent 70%); pointer-events: none; }
+.hero .wrap { position: relative; display: grid; gap: 28px; }
+@media (min-width: 960px) {
+  .hero .wrap { grid-template-columns: minmax(0, 1.02fr) minmax(0, 1.08fr); align-items: center; gap: 42px; }
+}
+.hero-copy { display: grid; gap: 18px; justify-items: start; }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.actions .btn { flex: 1 1 200px; }
+@media (min-width: 600px) { .actions .btn { flex: 0 0 auto; } }
+.strip { list-style: none; margin: 6px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.strip li { display: inline-flex; align-items: center; gap: 8px; padding: 7px 13px; border: 1px solid var(--line); border-radius: 999px; background: color-mix(in srgb, var(--bg-2) 70%, transparent); font-size: .9rem; }
+.strip svg { width: 15px; height: 15px; color: var(--teal); flex: none; }
+
+.frame { border-radius: 18px; padding: 6px; background: linear-gradient(180deg, var(--line), transparent); }
+.frame-inner { position: relative; border-radius: 12px; overflow: hidden; border: 1px solid var(--line); background: #000; }
+.frame-inner img { width: 100%; height: auto; }
+
+/* Intro video player box */
+.video-box { display: grid; gap: 10px; }
+.video-stage { position: relative; aspect-ratio: 16 / 9; background: #000; }
+.video-stage video { width: 100%; height: 100%; object-fit: cover; }
+.video-poster { position: relative; width: 100%; height: 100%; cursor: pointer; border: 0; padding: 0; background: #000; display: block; text-align: inherit; }
+.video-poster img { width: 100%; height: 100%; object-fit: cover; }
+.video-scrim { position: absolute; inset: 0; background: linear-gradient(180deg, transparent 42%, rgba(4, 18, 26, .86) 100%); display: flex; align-items: flex-end; justify-content: space-between; gap: 14px; padding: 18px; }
+.play-pill { display: inline-flex; align-items: center; gap: 10px; padding: 10px 18px; border-radius: 999px; background: var(--teal); color: var(--on-accent); font-weight: 700; font-size: .95rem; box-shadow: 0 12px 28px rgba(0, 0, 0, .45); transition: transform .2s var(--ease), background .2s; }
+.video-poster:hover .play-pill { transform: scale(1.03); background: color-mix(in srgb, var(--teal) 85%, white); }
+.play-pill svg { width: 18px; height: 18px; }
+.video-dur { padding: 5px 12px; border-radius: 999px; background: rgba(6, 20, 28, .82); border: 1px solid var(--line); color: var(--ink); font-size: .85rem; font-weight: 600; }
+.video-cap { color: var(--muted); font-size: .9rem; }
+
+/* ---------- Cards ---------- */
+.cards { display: grid; gap: 14px; grid-template-columns: 1fr; }
+@media (min-width: 680px) { .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1000px) { .cards.three { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.card { display: grid; gap: 10px; align-content: start; padding: 22px; border-radius: var(--r); background: var(--bg); border: 1px solid var(--line); }
+section:not(.alt) .card { background: var(--bg-2); }
+.card p { color: var(--muted); font-size: .97rem; }
+.ico { width: 40px; height: 40px; border-radius: 11px; display: grid; place-items: center; background: color-mix(in srgb, var(--teal) 12%, var(--panel)); color: var(--teal); border: 1px solid var(--line); }
+.ico svg { width: 20px; height: 20px; }
+
+/* ---------- Screenshots ---------- */
+.tabs { display: flex; gap: 6px; overflow-x: auto; padding: 4px; border: 1px solid var(--line); border-radius: 999px; background: var(--bg-2); width: max-content; max-width: 100%; margin-bottom: 14px; scrollbar-width: none; }
+.tabs::-webkit-scrollbar { display: none; }
+.tab { padding: 9px 16px; border-radius: 999px; border: 0; background: none; cursor: pointer; font-size: .92rem; font-weight: 500; color: var(--muted); white-space: nowrap; }
+.tab:hover { color: var(--ink); }
+.tab[aria-selected="true"] { background: var(--panel); color: var(--ink); box-shadow: inset 0 0 0 1px var(--line); }
+.shot { margin: 0; display: grid; gap: 12px; }
+.shot img { transition: opacity .25s; }
+.shot figcaption { color: var(--muted); font-size: .95rem; max-width: 70ch; }
+.zoom-note { color: var(--muted); font-size: .85rem; }
+
+/* ---------- Onboarding ---------- */
+.steps { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; counter-reset: s; grid-template-columns: 1fr; }
+@media (min-width: 680px) { .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1000px) { .steps { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.steps li { counter-increment: s; display: grid; gap: 8px; align-content: start; padding-top: 16px; border-top: 2px solid var(--line); }
+.steps li::before { content: "خطوة " counter(s, arabic-indic); font-weight: 600; font-size: .88rem; color: var(--teal); }
+.steps p { color: var(--muted); font-size: .97rem; }
+
+/* ---------- Pricing (800 EGP / 4 users + 150 EGP calculator) ---------- */
+.pricing-grid { display: grid; gap: 18px; grid-template-columns: 1fr; }
+@media (min-width: 880px) { .pricing-grid { grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); align-items: stretch; } }
+.plan { display: flex; flex-direction: column; gap: 14px; padding: clamp(22px, 4vw, 32px); border-radius: 20px; border: 1px solid var(--line); background: linear-gradient(135deg, color-mix(in srgb, var(--teal) 9%, var(--bg-2)), var(--bg-2) 65%); }
+.plan.hot { border-color: var(--teal); }
+.plan .tag { align-self: start; padding: 3px 12px; border-radius: 999px; background: var(--teal); color: var(--on-accent); font-size: .82rem; font-weight: 700; }
+.plan .who { color: var(--muted); font-size: .96rem; }
+.plan .price { font-size: 1.05rem; color: var(--muted); }
+.plan .price b { font-size: clamp(1.9rem, 5vw, 2.5rem); color: var(--ink); font-weight: 700; }
+.plan .seats { font-weight: 600; padding-top: 12px; border-top: 1px solid var(--line); }
+.plan ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 9px; }
+.plan li { display: grid; grid-template-columns: 20px 1fr; gap: 8px; font-size: .96rem; }
+.plan li svg { width: 18px; height: 18px; color: var(--teal); margin-top: 5px; }
+.plan .btn { margin-top: auto; width: 100%; }
+
+.calc { padding: 16px; border-radius: 14px; background: var(--bg); border: 1px solid var(--line); display: grid; gap: 12px; }
+.calc-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; font-size: .95rem; }
+.stepper { display: inline-flex; align-items: center; border-radius: 999px; border: 1px solid var(--line); background: var(--bg-2); overflow: hidden; }
+.stepper button { width: 38px; height: 38px; border: 0; background: transparent; color: var(--ink); font-size: 1.2rem; font-weight: 700; cursor: pointer; }
+.stepper button:hover { background: var(--panel); color: var(--teal); }
+.stepper output { min-width: 42px; text-align: center; font-weight: 700; }
+.calc-total { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; padding-top: 10px; border-top: 1px solid var(--line); }
+.calc-total strong { font-size: 1.35rem; color: var(--teal); }
+
+/* ---------- FAQ ---------- */
+.faq { display: grid; gap: 10px; max-width: 860px; }
+.faq details { border: 1px solid var(--line); border-radius: 14px; background: var(--bg); }
+.faq summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; gap: 14px; align-items: center; padding: 16px 18px; font-weight: 600; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; flex: none; width: 28px; height: 28px; display: grid; place-items: center; border-radius: 50%; border: 1px solid var(--line); color: var(--teal); font-size: 1.1rem; line-height: 1; }
+.faq details[open] summary::after { content: "−"; }
+.faq details p { padding: 0 18px 18px; color: var(--muted); }
+.faq-cta { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+
+/* ---------- Demo form ---------- */
+.demo { display: grid; gap: 28px; border-radius: 28px; border: 1px solid var(--line); background: radial-gradient(120% 140% at 100% 0%, color-mix(in srgb, var(--blue) 26%, var(--bg-2)), var(--bg-2) 60%); padding: clamp(20px, 5vw, 52px); }
+@media (min-width: 900px) { .demo { grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 44px; } }
+.demo-copy { display: grid; gap: 14px; align-content: start; }
+.demo-copy dl { margin: 10px 0 0; display: grid; gap: 4px; }
+.demo-copy dt { color: var(--muted); font-size: .88rem; }
+.demo-copy dd { margin: 0; font-weight: 600; }
+.demo-copy dd a { text-decoration: none; }
+form { display: grid; gap: 16px; padding: clamp(18px, 4vw, 26px); border-radius: 20px; background: var(--bg); border: 1px solid var(--line); min-width: 0; }
+.field { display: grid; gap: 6px; }
+.field > label, legend { font-size: .95rem; font-weight: 600; }
+.opt { color: var(--muted); font-weight: 400; font-size: .85rem; }
+.req { color: var(--teal); }
+input[type="text"] { width: 100%; min-height: 48px; padding: 11px 13px; border-radius: 12px; border: 1px solid var(--line); background: var(--bg-2); color: var(--ink); }
+input[type="text"]:focus { border-color: var(--teal); outline: 2px solid color-mix(in srgb, var(--teal) 40%, transparent); outline-offset: 1px; }
+input[aria-invalid="true"] { border-color: var(--danger); }
+fieldset { border: 0; margin: 0; padding: 0; display: grid; gap: 8px; min-width: 0; }
+legend { padding: 0; margin-bottom: 8px; }
+.choices { display: flex; flex-wrap: wrap; gap: 8px; }
+.choice { position: relative; }
+.choice input { position: absolute; opacity: 0; inset: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; }
+.choice span { display: inline-flex; align-items: center; min-height: 44px; padding: 10px 16px; border-radius: 999px; border: 1px solid var(--line); background: var(--bg-2); font-size: .95rem; }
+.choice input:checked + span { border-color: var(--teal); background: color-mix(in srgb, var(--teal) 16%, var(--bg-2)); }
+.choice input:focus-visible + span { outline: 2px solid var(--teal); outline-offset: 2px; }
+.error { color: var(--danger); font-size: .88rem; min-height: 0; }
+.error:empty { display: none; }
+form .btn { width: 100%; }
+.form-help { color: var(--muted); font-size: .88rem; }
+.status { font-size: .95rem; padding: 12px 14px; border-radius: 12px; border: 1px solid var(--line); background: var(--bg-2); }
+.status:empty { display: none; }
+.status a { color: var(--teal); }
+
+/* ---------- Footer ---------- */
+footer { padding-block: 44px 32px; color: var(--muted); font-size: .93rem; border-top: 1px solid var(--line); }
+.foot { display: grid; gap: 22px; }
+@media (min-width: 760px) { .foot { grid-template-columns: 1.2fr 1fr 1fr; } }
+.foot b { color: var(--ink); font-size: 1.05rem; }
+.foot ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.foot a { text-decoration: none; }
+.foot a:hover { color: var(--ink); }
+.foot-base { margin-top: 26px; padding-top: 18px; border-top: 1px solid var(--line); font-size: .86rem; }
+
+/* ---------- Fixed demo button on phones ---------- */
+.sticky-cta { position: fixed; inset-inline: 0; bottom: 0; z-index: 45; padding: 10px 16px calc(env(safe-area-inset-bottom, 0px) + 10px); background: linear-gradient(0deg, var(--bg) 60%, transparent); transition: transform .3s var(--ease), opacity .3s, visibility 0s; }
+.sticky-cta .btn { width: 100%; box-shadow: 0 14px 30px -14px #000; }
+.sticky-cta.hide { transform: translateY(110%); opacity: 0; visibility: hidden; transition: transform .3s var(--ease), opacity .3s, visibility 0s .3s; }
+@media (max-width: 759px) { body { padding-bottom: calc(env(safe-area-inset-bottom, 0px) + 76px); } }
+@media (min-width: 760px) { .sticky-cta { display: none; } }
+
+/* ---------- Full-size screenshot viewer ---------- */
+.zoomable { cursor: zoom-in; }
+.zoom-hint { position: absolute; left: 10px; bottom: 10px; width: 40px; height: 40px; display: grid; place-items: center; border-radius: 50%; border: 1px solid var(--line); background: rgba(6, 20, 28, .82); color: var(--ink); cursor: pointer; }
+.zoom-hint svg { width: 18px; height: 18px; }
+.zoom-hint:hover, .zoom-hint:focus-visible { border-color: var(--teal); }
+body.lb-open { overflow: hidden; }
+.lightbox { position: fixed; inset: 0; z-index: 100; display: none; flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 64px 12px 20px; background: rgba(3, 10, 14, .96); }
+.lightbox.open { display: flex; }
+.lightbox img { max-width: min(100%, 1600px); max-height: calc(100dvh - 150px); width: auto; height: auto; border-radius: 10px; border: 1px solid var(--line); background: #000; object-fit: contain; touch-action: pinch-zoom; }
+.lightbox figcaption { color: var(--muted); font-size: .9rem; text-align: center; max-width: 70ch; }
+.lb-btn { position: absolute; width: 46px; height: 46px; display: grid; place-items: center; border-radius: 50%; border: 1px solid var(--line); background: var(--panel); color: var(--ink); cursor: pointer; font-size: 1.4rem; line-height: 1; }
+.lb-btn:hover, .lb-btn:focus-visible { border-color: var(--teal); outline: none; }
+.lb-close { top: 12px; left: 12px; }
+.lb-prev, .lb-next { top: 50%; margin-top: -23px; transform: scaleX(-1); }
+.lb-prev { right: 12px; }
+.lb-next { left: 12px; }
+.lightbox.single .lb-prev, .lightbox.single .lb-next { display: none; }
+@media (max-width: 760px) { .lb-prev, .lb-next { top: auto; bottom: 14px; margin-top: 0; } .lightbox { padding-bottom: 76px; } }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+</style>
 </head>
-<body class="theme-clinic has-sticky-cta">
-<a class="skip-link" href="#main">الانتقال إلى المحتوى</a>
+<body>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
   <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
-  <symbol id="i-expand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></symbol>
   <symbol id="i-play" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5-11-6.5z"/></symbol>
   <symbol id="i-tooth" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 3.5c-2.5 0-4 2-4 4.5 0 3 1.5 4.5 2 7s1 6 2.7 6c1.6 0 1.6-4.5 3.8-4.5s2.2 4.5 3.8 4.5c1.7 0 2.2-3.5 2.7-6s2-4 2-7c0-2.5-1.5-4.5-4-4.5-1.8 0-2.6 1-4.5 1s-2.7-1-4.5-1z"/></symbol>
   <symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
-  <symbol id="i-cash" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></symbol>
+  <symbol id="i-cash" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="6" width="19" height="12" rx="2"/><circle cx="12" cy="12" r="2.6"/><path d="M6 9.5v5M18 9.5v5"/></symbol>
   <symbol id="i-box" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8l-9-5-9 5 9 5 9-5z"/><path d="M3 8v8l9 5 9-5V8M12 13v8"/></symbol>
   <symbol id="i-chart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19h16M7 15v-4M12 15V7M17 15v-6"/></symbol>
+  <symbol id="i-people" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c.6-3.4 3-5.5 6-5.5s5.4 2.1 6 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M16.5 14.3c2.3.3 4 2 4.5 4.7"/></symbol>
   <symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol>
   <symbol id="i-devices" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="14" height="10" rx="1.5"/><path d="M6 18h6M9 14v4"/><rect x="16" y="8" width="6" height="12" rx="1.5"/></symbol>
-  <symbol id="i-people" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c.6-3.4 3-5.5 6-5.5s5.4 2.1 6 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M16.5 14.3c2.3.3 4 2 4.5 4.7"/></symbol>
 </svg>
 
-<header class="site-header">
-  <div class="wrap header-inner">
-    <a class="brand" href="#main">
-      <img src="../../assets/logo.png" alt="Orbis" width="30" height="30">
-      <span class="brand-name">نظام أوربيس للعيادات</span>
-    </a>
-
-    <nav aria-label="أقسام صفحة نظام العيادات">
-      <ul class="nav-links">
-        <li><a href="#intro-video">فيديو التعريف</a></li>
-        <li><a href="#workflow">دورة الشغل</a></li>
-        <li><a href="#screenshots">الشاشات</a></li>
-        <li><a href="#pricing">الاشتراك</a></li>
-        <li><a href="#faq">الأسئلة الشائعة</a></li>
-        <li><a href="../">موقع Orbis</a></li>
-      </ul>
-    </nav>
-
-    <div class="header-actions">
-      <a class="lang-switch latin" href="../../clinic/" hreflang="en" lang="en" data-lang="en">English</a>
-      <a class="btn btn-primary btn-sm" href="#demo">احجز عرض للعيادة</a>
-      <button class="burger" type="button" aria-expanded="false" aria-controls="mobile-drawer" aria-label="فتح القائمة" data-open-label="فتح القائمة" data-close-label="إغلاق القائمة">
-        <svg aria-hidden="true"><use href="#i-menu"/></svg>
-      </button>
-    </div>
-  </div>
-
-  <div class="mobile-drawer" id="mobile-drawer" aria-label="قائمة الموبايل">
-    <nav>
-      <a href="#intro-video">فيديو التعريف</a>
-      <a href="#workflow">دورة الشغل في العيادة</a>
-      <a href="#screenshots">شاشات البرنامج</a>
-      <a href="#security">الصلاحيات والأشعة</a>
-      <a href="#pricing">الاشتراك والأسعار</a>
-      <a href="#faq">الأسئلة الشائعة</a>
-      <a href="../">العودة لموقع Orbis</a>
-    </nav>
-    <div class="drawer-cta">
-      <a class="btn btn-primary" href="#demo">احجز عرض للعيادة</a>
+<header class="header">
+  <div class="wrap">
+    <div class="bar">
+      <a class="brand" href="#overview"><b>Orbis Clinic Suite</b><small>من <span>Orbis Solutions</span></small></a>
+      <nav class="nav" aria-label="أقسام الصفحة">
+        <ul>
+          <li><a href="#features">المميزات</a></li>
+          <li><a href="#screenshots">الشاشات</a></li>
+          <li><a href="#pricing">الاشتراك</a></li>
+          <li><a href="#faq">أسئلة شائعة</a></li>
+        </ul>
+      </nav>
+      <a class="back" href="../">موقع Orbis <span class="arrow">←</span></a>
+      <a class="lang" href="../../clinic/" hreflang="en" lang="en">English</a>
+      <a class="btn btn-primary bar-cta" href="#demo">احجز ديمو</a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="drop" aria-label="فتح القائمة"><span></span></button>
+      <div class="drop" id="drop">
+        <a href="#features">المميزات</a>
+        <a href="#screenshots">شاشات البرنامج</a>
+        <a href="#pricing">الاشتراك والأسعار</a>
+        <a href="#faq">أسئلة شائعة</a>
+        <a href="../">الرجوع لموقع Orbis</a>
+        <a class="btn btn-primary" href="#demo">احجز ديمو للعيادة</a>
+      </div>
     </div>
   </div>
 </header>
 
-<main id="main">
-  <!-- 1. Hero + Intro Video -->
+<main>
+  <!-- 1. Overview + Introduction Video -->
   <section class="hero" id="overview">
-    <div class="wrap hero-grid">
+    <div class="wrap">
       <div class="hero-copy">
-        <p class="kicker">إدارة عيادات الأسنان في مصر</p>
-        <h1>إدارة عيادتك من الاستقبال ومخطط الأسنان لحد صافي الربح</h1>
-        <p class="lede">نظام أوربيس للعيادات بيجمع الحجوزات، ملف المريض الكامل، مخطط الأسنان الرقمي <span class="latin">FDI</span>، الفواتير والمخزن التلقائي، وتقارير الأرباح في برنامج واحد شغّال بالعربي والإنجليزي على كمبيوتر الاستقبال وتابلت الدكتور.</p>
+        <p class="eyebrow">إدارة عيادات الأسنان في مصر</p>
+        <h1>إدارة عيادتك من الاستقبال وشارت الأسنان، <span class="grad">لحد المالية والمخزون.</span></h1>
+        <p class="lede">Orbis Clinic Suite بيجمع الداشبورد حسب الدور، ملفات المرضى، المواعيد والدكاترة، شارت FDI وشارت اللثة، الروشتة، الفواتير بطرق الدفع المصرية، المالية والمخزون — بالعربي والإنجليزي وبأمان كامل لبيانات عيادتك.</p>
         <div class="actions">
-          <a class="btn btn-primary" href="#demo">احجز عرض حي للعيادة</a>
-          <a class="btn btn-secondary" href="#pricing">الاشتراك: 800 ج.م / شهر</a>
+          <a class="btn btn-primary" href="#demo">احجز ديمو على واتساب</a>
+          <a class="btn btn-ghost" href="#pricing">الاشتراك: 800 ج.م / شهر</a>
         </div>
-        <ul class="hero-meta">
+        <ul class="strip" aria-label="أهم مميزات النظام">
           <li><svg aria-hidden="true"><use href="#i-check"/></svg>عربي وإنجليزي</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>كمبيوتر ويندوز وتابلت أندرويد</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>فودافون كاش وإنستاباي</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>5 أدوار بصلاحيات محمية</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>4 أدوار (أدمن، دكتور، استقبال، مخزن)</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>فودافون كاش وإنستاباي وتأمين</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>4 حسابات في الاشتراك الأساسي</li>
         </ul>
       </div>
 
-      <!-- Introduction Video Slot (ready for assets/video/clinic-intro.mp4) -->
-      <div class="video-frame" id="intro-video">
-        <div class="video-stage" id="clinic-video-stage">
-          <div class="video-preview">
-            <img src="../../assets/video/clinic-intro-poster.webp" alt="فيديو تعريفي بنظام أوربيس للعيادات" width="1280" height="720" fetchpriority="high" style="object-position:center">
-            <div class="video-overlay">
-              <button class="play-circle" type="button" id="intro-play-btn" aria-label="تشغيل فيديو التعريف بالبرنامج">
-                <svg aria-hidden="true"><use href="#i-play"/></svg>
-              </button>
-              <span class="video-badge">فيديو تعريفي (دقيقة واحدة) — شغّل الآن</span>
-            </div>
+      <div class="video-box" id="intro-video">
+        <div class="frame">
+          <div class="frame-inner video-stage" id="clinic-video-stage">
+            <button type="button" class="video-poster" id="intro-play-btn" aria-label="تشغيل فيديو التعريف بالبرنامج">
+              <img src="../../assets/video/clinic-intro-poster.webp" alt="فيديو تعريفي بنظام Orbis Clinic Suite" width="1280" height="720" fetchpriority="high">
+              <span class="video-scrim">
+                <span class="play-pill"><svg aria-hidden="true"><use href="#i-play"/></svg>شغّل فيديو التعريف</span>
+                <span class="video-dur">1:03</span>
+              </span>
+            </button>
           </div>
         </div>
-        <div class="video-bar">
-          <span><strong>نظرة سريعة على البرنامج</strong> — جولة عملية في الاستقبال ومخطط الأسنان والفواتير</span>
-          <a href="#demo" style="color:var(--clinic);font-weight:600;text-decoration:none">اطلب عرض مباشر ←</a>
-        </div>
+        <p class="video-cap">فيديو تعريفي سريع (دقيقة واحدة) يوضح فكرة النظام وطريقة تشغيله في العيادة.</p>
       </div>
     </div>
   </section>
 
-  <!-- 2. Workflow (Patient Journey from Reception to Net Profit) -->
-  <section id="workflow" class="alt">
+  <!-- 2. Features (Exact 10 modules from product spec) -->
+  <section id="features" class="alt">
     <div class="wrap">
-      <div class="section-head">
-        <p class="kicker">دورة الشغل اليومية</p>
-        <h2>كل خطوة في يوم العيادة مترابطة تلقائياً بدون ورق ضايع</h2>
-        <p class="lede">بدل ما الاستقبال يكتب في دفتر والدكتور في ملف والحسابات في إكسيل، كل شاشة بتسلّم للتانية لحظياً.</p>
+      <div class="head">
+        <p class="eyebrow">المميزات الكاملة</p>
+        <h2>كل تفاصيل عيادة الأسنان في نظام واحد واضح.</h2>
+        <p class="lede">مصمم لطريقة الشغل الفعلية في عيادات الأسنان المصرية — من أول حجز المريض لحد قايمة الدخل والمخزون.</p>
       </div>
-
-      <div class="workflow-list">
-        <article class="workflow-row">
-          <span class="workflow-num">01</span>
-          <h3>الاستقبال والحجز وقائمة الانتظار</h3>
-          <p>حجز المواعيد حسب الدكتور ونوع الكشف أو المتابعة. بمجرد ما المريض يوصل ويسجّل حضور في الاستقبال، اسمه بيظهر فوراً في قائمة الانتظار على جهاز أو تابلت الدكتور.</p>
+      <div class="cards three">
+        <article class="card">
+          <span class="ico"><svg aria-hidden="true"><use href="#i-chart"/></svg></span>
+          <h3>الداشبورد حسب الدور</h3>
+          <p><strong>الأدمن:</strong> أرقام النهارده، فلوس الشهر مقارنة بالشهر اللي فات، رسم آخر 12 شهر، أرصدة الكاش والبنك والمستحقات والتأمين وقايمة «محتاج انتباهك».<br><strong>الدكتور:</strong> مرضى النهارده، المريض الحالي فور الـ check-in، وجدول 7 أيام.<br><strong>الاستقبال:</strong> مواعيد النهارده وإجراءات سريعة — ولو الأدمن بيكشف كمان، بيبدّل بين الشاشتين.</p>
         </article>
-
-        <article class="workflow-row">
-          <span class="workflow-num">02</span>
-          <h3>الكشف ومخطط الأسنان الرقمي (FDI)</h3>
-          <p>سجّل حالة كل سطح في السن (تسوس، حشو، طربوش، علاج عصب، زراعة، خلع) للأسنان الدائمة واللبنية، مع التاريخ المرضي وخطط العلاج والأشعة والروشتة كلها في شاشة واحدة بدون تنقل بين شاشات.</p>
+        <article class="card">
+          <span class="ico"><svg aria-hidden="true"><use href="#i-people"/></svg></span>
+          <h3>ملفات المرضى</h3>
+          <p>ملف برقم لكل مريض وبحث سريع بالاسم أو رقم الملف أو التليفون، مع البيانات الشخصية والطبية (حساسية، أدوية، تاريخ مرضي)، جهة الطوارئ، التأمين، الموافقة، تاريخ الزيارات، والحجز من ملف المريض مباشرة.</p>
         </article>
-
-        <article class="workflow-row">
-          <span class="workflow-num">03</span>
-          <h3>الفواتير المصرية والمخزن التلقائي</h3>
-          <p>تحصيل كاش، فيزا، فودافون كاش، إنستاباي أو تأمين مع دعم الدفعات الجزئية وقائمة المديونيات المتبقية. ومع كل إجراء بيتسجل، المستلزمات المستخدمة بتتخصم تلقائياً من المخزن.</p>
+        <article class="card">
+          <span class="ico"><svg aria-hidden="true"><use href="#i-cal"/></svg></span>
+          <h3>المواعيد والدكاترة</h3>
+          <p>يومية العيادة وحجز بالدكتور والمدة ونوع العلاج والشكوى، مع منع حجز الدكتور مرتين في نفس الوقت، و check-in والتراجع عنه، إنهاء الزيارة، إلغاء بسبب، وقايمة الدكاترة وملف كل دكتور.</p>
         </article>
-
-        <article class="workflow-row">
-          <span class="workflow-num">04</span>
-          <h3>تقارير الربح الصافي والمساعد المالي الذكي</h3>
-          <p>شوف الإيرادات والمصروفات والربح الصافي والكاش في الدرج مع اتجاهات آخر 12 شهر حسب الدكتور أو الخدمة أو طريقة الدفع — واسأل المساعد المالي بالعربي أو الإنجليزي «ليه الشهر ده أقل؟» يجاوبك من أرقام عيادتك.</p>
+        <article class="card">
+          <span class="ico"><svg aria-hidden="true"><use href="#i-tooth"/></svg></span>
+          <h3>الملف الطبي وشارت الأسنان واللثة</h3>
+          <p>شارت أسنان FDI (دايمة ولبنية) بحالة كل سنة وسطح وملاحظات، وشارت اللثة (عمق الجيوب والنزيف)، والتشخيص وخطة العلاج وطباعتها، وأشعة وصور قبل وبعد — والاستقبال يرفع أشعة أو صورة للدكتور ومايقدرش يفتحها بعدها.</p>
+        </article>
+        <article class="card">
+          <span class="ico"><svg aria-hidden="true"><use href="#i-doc"/></svg></span>
+          <h3>الروشتة والأدوية</h3>
+          <p>قايمة أدوية العيادة بجرعاتها مع إكمال تلقائي، واقتراح الأدوية المعتادة مع كل علاج (بتتضاف بضغطة مش لوحدها)، وتنبيه حساسية (مش فحص تداخلات دوائية)، مع طباعة الروشتة وحفظها في ملف المريض.</p>
+        </article>
+        <article class="card">
+          <span class="ico"><svg aria-hidden="true"><use href="#i-cash"/></svg></span>
+          <h3>الفواتير وطرق الدفع</h3>
+          <p>قايمة أسعار العلاجات وخامات كل علاج. فاتورة بدون تحصيل أو بجزء أو بالكامل (كاش، فيزا، فودافون كاش، إنستاباي، تأمين)، مع تحصيل لاحق، سجل دفعات، خصم بسبب، فلترة بالتاريخ وطباعة.</p>
+        </article>
+        <article class="card">
+          <span class="ico"><svg aria-hidden="true"><use href="#i-chart"/></svg></span>
+          <h3>المالية والمصروفات (للأدمن)</h3>
+          <p>فترات جاهزة أو أيام تختارها مع مقارنة بالفترة اللي قبلها، قايمة دخل على أساس نقدي، نسبة التحصيل، متوسط الفاتورة، نسبة المصروفات، أيام التحصيل، الدخل حسب الدكتور والإجراء وطريقة الدفع، المستحقات والمصروفات بالتصنيف.</p>
+        </article>
+        <article class="card">
+          <span class="ico"><svg aria-hidden="true"><use href="#i-box"/></svg></span>
+          <h3>المخزون والخصم التلقائي</h3>
+          <p>متابعة الأصناف والكميات والتكلفة وإجمالي قيمة المخزون، مع تنبيه النواقص وخصم الخامات تلقائياً مع فاتورة كل زيارة.</p>
+        </article>
+        <article class="card">
+          <span class="ico"><svg aria-hidden="true"><use href="#i-devices"/></svg></span>
+          <h3>الفريق وإعدادات العيادة</h3>
+          <p>أدوار: أدمن، دكتور، استقبال، مخزن. تعديل وتعطيل الموظفين، عدد المقاعد ومين أونلاين، لوجو واسم العيادة على البرنامج والمطبوعات مع Powered by Orbis، و checklist لتجهيز العيادة أول مرة، عربي وإنجليزي.</p>
         </article>
       </div>
+      <div class="after"><a class="btn btn-primary" href="#demo">شوف البرنامج على دورة شغل عيادتك</a></div>
     </div>
   </section>
 
-  <!-- 3. Interactive Screenshots -->
+  <!-- 3. Screenshots -->
   <section id="screenshots">
     <div class="wrap">
-      <div class="section-head">
-        <p class="kicker">من داخل البرنامج</p>
-        <h2>تصفّح شاشات نظام أوربيس للعيادات</h2>
-        <p class="lede">بدّل بين الشاشات واضغط على أي صورة للتكبير ومراجعة التفاصيل.</p>
+      <div class="head">
+        <p class="eyebrow">شاشات البرنامج</p>
+        <h2>شوف Orbis Clinic Suite من جوّه.</h2>
+        <p class="lede">لقطات حقيقية من واجهة البرنامج. اختار أي شاشة واضغط على الصورة لتكبيرها.</p>
       </div>
-
       <div data-gallery>
-        <div class="tabs" role="tablist" aria-label="شاشات نظام أوربيس للعيادات">
-          <button class="tab" role="tab" id="ctab-chart" aria-selected="true" aria-controls="cshot-panel" data-src="../../assets/work/clinic-dental-chart.webp" data-w="1024" data-h="488" data-alt="مخطط الأسنان الرقمي FDI" data-desc="مخطط الأسنان الرقمي: تسجيل تفصيلي لكل سطح في السن (تسوس، حشو، طربوش، علاج عصب، زراعة وخلع) بترقيم FDI.">مخطط الأسنان FDI</button>
-          <button class="tab" role="tab" id="ctab-patient" aria-selected="false" aria-controls="cshot-panel" data-src="../../assets/work/clinic-patient.webp" data-w="1024" data-h="483" data-alt="ملف المريض والتاريخ المرضي" data-desc="ملف المريض: بيانات التواصل، الإقرار الموقع، التاريخ المرضي، وسجل المواعيد السابقة والقادمة مع فتح شاشة الكشف بضغطة واحدة.">ملف المريض</button>
-          <button class="tab" role="tab" id="ctab-treat" aria-selected="false" aria-controls="cshot-panel" data-src="../../assets/work/clinic-treatments.webp" data-w="1024" data-h="486" data-alt="قائمة العلاجات والأسعار بالجنيه" data-desc="قائمة العلاجات والأسعار: أكواد واضحة للخدمات بالعربي والإنجليزي بالجنيه المصري مع ربط كل إجراء بمستلزماته في المخزن.">العلاجات والأسعار</button>
-          <button class="tab" role="tab" id="ctab-dash" aria-selected="false" aria-controls="cshot-panel" data-src="../../assets/work/clinic-dashboard.webp" data-w="1024" data-h="483" data-alt="لوحة المتابعة اليومية والمالية" data-desc="لوحة المتابعة: خطوات إعداد العيادة، مواعيد اليوم، قائمة الانتظار، وملخص الإيرادات والمصروفات والربح الشهري.">لوحة المتابعة</button>
+        <div class="tabs" role="tablist" aria-label="شاشات نظام العيادات">
+          <button class="tab" role="tab" id="tab-chart" aria-selected="true" aria-controls="shot-panel" data-src="../../assets/work/clinic-dental-chart.webp" data-w="1024" data-h="488" data-alt="مخطط الأسنان الرقمي FDI" data-desc="شارت الأسنان FDI (دايمة ولبنية) وشارت اللثة: حالة كل سنة وسطح، مع الملاحظات.">مخطط الأسنان FDI</button>
+          <button class="tab" role="tab" id="tab-patient" aria-selected="false" aria-controls="shot-panel" tabindex="-1" data-src="../../assets/work/clinic-patient.webp" data-w="1024" data-h="483" data-alt="ملف المريض والتاريخ المرضي" data-desc="ملف المريض: البيانات الشخصية والطبية (حساسية، أدوية، تاريخ مرضي)، الطوارئ، الموافقة وتاريخ الزيارات.">ملف المريض</button>
+          <button class="tab" role="tab" id="tab-treat" aria-selected="false" aria-controls="shot-panel" tabindex="-1" data-src="../../assets/work/clinic-treatments.webp" data-w="1024" data-h="486" data-alt="قائمة العلاجات والأسعار بالجنيه" data-desc="قائمة أسعار العلاجات وخامات كل علاج: أكواد واضحة بالعربي والإنجليزي بالجنيه المصري.">العلاجات والأسعار</button>
+          <button class="tab" role="tab" id="tab-dash" aria-selected="false" aria-controls="shot-panel" tabindex="-1" data-src="../../assets/work/clinic-dashboard.webp" data-w="1024" data-h="483" data-alt="لوحة متابعة العيادة والإيرادات" data-desc="داشبورد الأدمن: checklist تجهيز العيادة، أرقام النهارده، وفلوس الشهر مقارنة بالشهر اللي فات.">لوحة المتابعة</button>
         </div>
-
-        <figure class="shot-frame" role="tabpanel" id="cshot-panel" aria-labelledby="ctab-chart" style="margin:0">
-          <div class="shot-stage">
-            <img class="viewer-main" src="../../assets/work/clinic-dental-chart.webp" alt="مخطط الأسنان الرقمي FDI" width="1024" height="488" loading="lazy">
-          </div>
-          <figcaption class="shot-bar">
-            <span class="shot-caption">مخطط الأسنان الرقمي: تسجيل تفصيلي لكل سطح في السن (تسوس، حشو، طربوش، علاج عصب، زراعة وخلع) بترقيم FDI.</span>
-            <button class="zoom-btn" type="button" aria-label="عرض الصورة بالحجم الكامل">
-              <svg aria-hidden="true"><use href="#i-expand"/></svg>تكبير
-            </button>
-          </figcaption>
+        <figure class="shot" role="tabpanel" id="shot-panel" aria-labelledby="tab-chart">
+          <div class="frame"><div class="frame-inner"><img class="viewer-main" src="../../assets/work/clinic-dental-chart.webp" alt="مخطط الأسنان الرقمي FDI" width="1024" height="488" loading="lazy"></div></div>
+          <figcaption>شارت الأسنان FDI (دايمة ولبنية) وشارت اللثة: حالة كل سنة وسطح، مع الملاحظات.</figcaption>
         </figure>
+        <p class="zoom-note">اضغط على أي صورة أو زر التكبير لعرضها بالحجم الكامل.</p>
       </div>
     </div>
   </section>
 
-  <!-- 4. Security, Roles & Devices -->
-  <section id="security" class="alt">
+  <!-- 4. Security & Reliability -->
+  <section id="permissions" class="alt">
     <div class="wrap">
-      <div class="section-head">
-        <p class="kicker">الأمان والأجهزة</p>
-        <h2>خصوصية كاملة لبيانات مرضاك وأشعتهم، مع تزامن لحظي بين الأجهزة</h2>
+      <div class="head">
+        <p class="eyebrow">الأمان والاعتمادية</p>
+        <h2>بيانات عيادتك معزولة ومحمية وشغلك مش بيضيع.</h2>
       </div>
-      <div class="cards">
+      <div class="cards three">
         <article class="card">
-          <div class="card-top"><span class="ico-box"><svg aria-hidden="true"><use href="#i-people"/></svg></span></div>
-          <h3>5 أدوار بصلاحيات من قاعدة البيانات</h3>
-          <p>كل دور ليه شاشته الخاصة؛ موظف الاستقبال مبيشوفش الحسابات ولا التقارير المالية — والحماية مطبّقة على مستوى قاعدة البيانات مش مجرد إخفاء أزرار.</p>
+          <span class="ico"><svg aria-hidden="true"><use href="#i-lock"/></svg></span>
+          <h3>عزل كامل وصلاحيات في قاعدة البيانات</h3>
+          <p>كل عيادة معزولة تماماً والصلاحيات متطبقة في قاعدة البيانات نفسها، وملفات وأشعة المرضى محفوظة في مخزن خاص، والاستقبال يرفع الأشعة للدكتور من غير ما يقدر يفتحها بعدها.</p>
         </article>
         <article class="card">
-          <div class="card-top"><span class="ico-box"><svg aria-hidden="true"><use href="#i-lock"/></svg></span></div>
-          <h3>الأشعة والصور في مساحة عيادتك الخاصة</h3>
-          <p>ملفات الأشعة وصور الحالات بتتحفظ في مساحة محمية ومعزولة لعيادتك بس — ولو تفضل حفظها على كمبيوتر العيادة فقط نقدر نجهزلك ده.</p>
+          <span class="ico"><svg aria-hidden="true"><use href="#i-devices"/></svg></span>
+          <h3>تحديث لحظي وحفظ تلقائي للمسودات</h3>
+          <p>تحديث لحظي بين أجهزة العيادة، وتنبيه فوري لو النت فصل، وأي كلام ماتحفظش بيفضل محفوظ كمسودة على الجهاز عشان شغلك مايضيعش.</p>
         </article>
         <article class="card">
-          <div class="card-top"><span class="ico-box"><svg aria-hidden="true"><use href="#i-devices"/></svg></span></div>
-          <h3>تزامن بين ويندوز وتابلت أندرويد</h3>
-          <p>الاستقبال يشتغل على كمبيوتر ويندوز، والدكتور يفتح ملف المريض ومخطط الأسنان جنب الكرسي على تابلت أندرويد — وتحديثات سلسة بدون إعادة تثبيت.</p>
+          <span class="ico"><svg aria-hidden="true"><use href="#i-people"/></svg></span>
+          <h3>حماية الدخول والحسابات</h3>
+          <p>قفل تلقائي بعد 30 دقيقة خمول، حماية CAPTCHA، دعوة واستعادة كلمة السر بكود، وإضافة المستخدمين من خلالك إنت فقط.</p>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- 5. Pricing (800 EGP + 150 EGP per extra user) -->
+  <!-- 5. Pricing -->
   <section id="pricing">
     <div class="wrap">
-      <div class="section-head">
-        <p class="kicker">الاشتراك والتسعير</p>
-        <h2>تسعير واضح وبسيط بدون تكاليف مخفية</h2>
-        <p class="lede">بتاخد كل مميزات البرنامج بالكامل من أول يوم، وبتضيف مستخدمين زيادة وقت ما عيادتك تكبر.</p>
+      <div class="head">
+        <p class="eyebrow">الاشتراك والأسعار</p>
+        <h2>تسعير واضح وبسيط لعيادتك.</h2>
+        <p class="lede">كل مميزات البرنامج شغّالة معاك من أول يوم، ومعاك 4 حسابات أساسيين في الاشتراك.</p>
       </div>
 
-      <div class="clinic-pricing-grid">
+      <div class="pricing-grid">
         <article class="plan hot">
-          <div class="plan-head">
-            <h3>اشتراك العيادة</h3>
-            <span class="status-tag">شامل كل المميزات</span>
-          </div>
-          <p class="who">كل أدوات إدارة العيادة: مخطط الأسنان، الحجوزات، الفواتير، المخزن، التقارير والمساعد المالي.</p>
+          <span class="tag">شامل كل مميزات البرنامج</span>
+          <h3>اشتراك العيادة</h3>
+          <p class="who">مصمم لعيادات ومراكز الأسنان في مصر بواجهة عربي وإنجليزي.</p>
           <p class="price"><b>800 ج.م</b> <span>/ شهر</span></p>
-          <p class="seats">تشمل 4 حسابات: أدمن + استقبال + 2 دكتور · أي مستخدم إضافي بـ 150 ج.م / شهر</p>
+          <p class="seats">تشمل 4 حسابات: أدمن + استقبال + 2 دكتور<br><span class="small">أي مستخدم إضافي بـ 150 ج.م / شهر</span></p>
 
-          <!-- Interactive extra user calculator -->
-          <div class="calc-box" aria-label="حاسبة الاشتراك الشهري">
+          <div class="calc" aria-label="حاسبة المستخدمين الإضافيين">
             <div class="calc-row">
-              <span><strong>مستخدمين إضافيين</strong> (أطباء / استقبال / مساعدين)</span>
+              <span>مستخدمين إضافيين فوق الـ 4 حسابات</span>
               <div class="stepper">
                 <button type="button" id="u-minus" aria-label="تقليل مستخدم">−</button>
                 <output id="u-count" for="u-minus u-plus">0</output>
@@ -372,283 +521,296 @@
               </div>
             </div>
             <div class="calc-total">
-              <span>الإجمالي الشهري التقديري</span>
+              <span class="small">الإجمالي الشهري (إجمالي <span id="u-seats">4</span> حسابات)</span>
               <strong id="u-total">800 ج.م / شهر</strong>
             </div>
           </div>
 
-          <a class="btn btn-primary" href="#demo" id="pricing-cta" style="margin-top:20px">احجز عرض واشترك الآن</a>
+          <a class="btn btn-primary" href="#demo" id="pricing-cta">احجز ديمو واشترك عبر واتساب</a>
         </article>
 
-        <div class="included-card">
+        <article class="plan">
           <h3>كل ده مشمول في اشتراكك</h3>
           <ul>
-            <li><svg aria-hidden="true"><use href="#i-check"/></svg>مخطط أسنان رقمي FDI (دائم ولبني) وحفظ الأشعة والصور</li>
-            <li><svg aria-hidden="true"><use href="#i-check"/></svg>ملف المريض، خطط العلاج وطباعة الروشتة والخطط</li>
-            <li><svg aria-hidden="true"><use href="#i-check"/></svg>إدارة المواعيد وقائمة الانتظار اللحظية</li>
-            <li><svg aria-hidden="true"><use href="#i-check"/></svg>فواتير كاش وفيزا وفودافون كاش وإنستاباي وتأمين</li>
-            <li><svg aria-hidden="true"><use href="#i-check"/></svg>مخزن مستلزمات بيخصم تلقائياً مع كل إجراء</li>
-            <li><svg aria-hidden="true"><use href="#i-check"/></svg>تقارير أرباح 12 شهر والمساعد المالي الذكي</li>
-            <li><svg aria-hidden="true"><use href="#i-check"/></svg>واجهة عربية وإنجليزية وتزامن ويندوز وتابلت أندرويد</li>
-            <li><svg aria-hidden="true"><use href="#i-check"/></svg>فيديوهات شرح منظمة للفريق + دعم وتحديثات مستمرة</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>4 حسابات أساسيين: أدمن + استقبال + 2 دكتور</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>شارت أسنان FDI (دايمة ولبنية) وشارت اللثة وحفظ الأشعة والصور قبل وبعد</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>ملف المريض، خطط العلاج، والروشتة بالإكمال التلقائي وتنبيه الحساسية</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>المواعيد مع منع التداخل و check-in لحظي بين الاستقبال والدكتور</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>فواتير كاش وفيزا وفودافون كاش وإنستاباي وتأمين مع سجل دفعات ومستحقات</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>قايمة أسعار ومخزن بيخصم الخامات تلقائياً مع فاتورة كل زيارة</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>قايمة دخل نقدي ومؤشرات مالية ومصروفات ومقارنات للفترات</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>لوجو واسم عيادتك على البرنامج والمطبوعات + فيديوهات شرح كاملة للفريق</li>
           </ul>
-          <p class="form-help" style="margin-top:auto">عندك مركز طبي فيه أكتر من فرع؟ تواصل معنا لترتيب خطة الفروع والتدريب.</p>
-        </div>
+          <p class="small" style="margin-top:auto">عندك أكتر من فرع؟ تواصل معنا على واتساب لترتيب باقة الفروع.</p>
+        </article>
       </div>
     </div>
   </section>
 
   <!-- 6. FAQ -->
   <section id="faq" class="alt">
-    <div class="wrap faq-layout">
-      <div class="faq-side">
-        <p class="kicker">أسئلة الدكاترة</p>
-        <h2>أسئلة متكررة عن نظام أوربيس للعيادات</h2>
-        <p class="lede">عايز تشوف البرنامج شغّال قدامك على حالة كاملة؟ احجز عرض مباشر.</p>
-        <div class="actions">
-          <a class="btn btn-primary btn-sm" href="#demo">احجز عرض حي</a>
-        </div>
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">أسئلة شائعة</p>
+        <h2>أسئلة الدكاترة قبل الاشتراك.</h2>
       </div>
-
-      <div class="faq-list">
-        <details>
-          <summary>هل البرنامج بيشتغل على التابلت جنب كرسي الأسنان؟</summary>
-          <p>أيوه، فيه تزامن لحظي بين كمبيوتر الاستقبال (Windows) وتابلت الدكتور (Android)، بحيث تسجّل حالة الأسنان والخطة والروشتة مباشرة من التابلت.</p>
-        </details>
-        <details>
-          <summary>إزاي بيتحسب اشتراك العيادة لو عندي أكتر من دكتور أو موظف استقبال؟</summary>
-          <p>الاشتراك الأساسي للعيادة 800 جنيه شهرياً وبيشمل 4 حسابات (أدمن + استقبال + 2 دكتور)، وأي مستخدم إضافي فوقهم بـ 150 جنيه شهرياً. تقدر تزوّد أو تقلّل عدد المستخدمين في أي وقت.</p>
-        </details>
-        <details>
-          <summary>هل بيانات المرضى والأشعة آمنة ومفصولة؟</summary>
-          <p>كل عيادة ليها قاعدة بيانات ومساحة ملفات معزولة تماماً، ومفيش أي عيادة تانية تقدر تشوفها. ولو تحب حفظ الأشعة على جهاز العيادة فقط، نقدر نفعّل الخيار ده.</p>
-        </details>
-        <details>
-          <summary>هل الفريق هيحتاج وقت طويل عشان يتعلم البرنامج؟</summary>
-          <p>الواجهة بسيطة وقريبة من شغل العيادة الفعلي، ومع الاشتراك بنبعتلك سلسلة فيديوهات شرح مرتبة لكل شاشة، بالإضافة لتدريب ودعم مباشر على واتساب.</p>
-        </details>
-        <details>
-          <summary>هل يدعم الدفع الجزئي وفودافون كاش وإنستاباي؟</summary>
-          <p>أيوه، تقدر تسجّل دفعة تحت الحساب وتتابع المتبقي على كل مريض، وتسجّل طرق الدفع المحلية (كاش، فيزا، فودافون كاش، إنستاباي، تأمين) وتطلع تقارير بكل طريقة.</p>
-        </details>
+      <div class="faq">
+        <details><summary>اشتراك الـ 800 جنيه بيشمل كام مستخدم؟</summary><p>بيشمل 4 حسابات أساسيين: أدمن + موظف استقبال + 2 دكتور. وأي مستخدم إضافي فوقهم بـ 150 جنيه شهرياً.</p></details>
+        <details><summary>هل البرنامج بيشتغل على التابلت جنب الكرسي؟</summary><p>أيوه، في تزامن لحظي بين كمبيوتر الاستقبال (Windows) وتابلت الدكتور (Android) بحيث تتابع قائمة الانتظار وترسم مخطط الأسنان مباشرة.</p></details>
+        <details><summary>هل يدعم الدفع الجزئي وفودافون كاش وإنستاباي؟</summary><p>أيوه، تقدر تسجل دفعات جزئية وتتابع المتبقي على كل مريض، مع تسجيل كاش وفيزا وفودافون كاش وإنستاباي وتأمين.</p></details>
+        <details><summary>إزاي الفريق بيتعلم استخدام البرنامج؟</summary><p>مع الاشتراك بنبعتلك رابط مكتبة فيديوهات الشرح الكاملة (للاستقبال، للدكتور، وللأدمن) بالإضافة لتدريب ودعم مباشر على واتساب.</p></details>
+        <details><summary>هل أقدر أشوف ديمو للبرنامج قبل ما أشترك؟</summary><p>أكيد، احجز ديمو من الفورم تحت وهننسق معاك ميعاد نوريك فيه دورة شغل كاملة ونرد على كل أسئلتك.</p></details>
+      </div>
+      <div class="faq-cta">
+        <p class="small">عندك سؤال تاني؟ ابعتلنا على واتساب مباشرة.</p>
+        <a class="btn btn-primary" href="#demo">احجز ديمو للعيادة</a>
       </div>
     </div>
   </section>
 
-  <!-- 7. Demo Request Form -->
+  <!-- 7. Demo request via WhatsApp -->
   <section id="demo">
     <div class="wrap">
-      <div class="contact-box">
-        <div>
-          <p class="kicker">احجز عرض للعيادة</p>
-          <h2>شوف البرنامج شغّال على دورة شغل عيادتك</h2>
-          <p class="lede">سجّل بيانات العيادة والزر هيفتحلك رسالة واتساب جاهزة لتحديد ميعاد عرض سريع أونلاين أو في العيادة.</p>
-          <dl class="contact-meta">
-            <div>
-              <dt>اتصال / واتساب</dt>
-              <dd><a href="tel:+201100795310" dir="ltr">+20 110 079 5310</a></dd>
-            </div>
-            <div>
-              <dt>واتساب مباشر</dt>
-              <dd><a href="https://wa.me/201100795310" target="_blank" rel="noopener" dir="ltr">wa.me/201100795310</a></dd>
-            </div>
+      <div class="demo">
+        <div class="demo-copy">
+          <p class="eyebrow">احجز ديمو</p>
+          <h2>خلينا نوريك Orbis Clinic Suite على طريقة شغل عيادتك.</h2>
+          <p class="lede">ابعت طلبك على واتساب، وهننسّق معاك ميعاد مناسب لعرض عملي سريع للبرنامج.</p>
+          <dl>
+            <dt>اتصال / واتساب</dt>
+            <dd><a href="tel:+201100795310" dir="ltr">+20 110 079 5310</a></dd>
           </dl>
         </div>
-
-        <form class="form-grid" id="clinic-demo-form" novalidate>
-          <div class="form-row">
-            <div class="field">
-              <label for="c-name">اسم الدكتور / المسؤول <span class="req" aria-hidden="true">*</span></label>
-              <input type="text" id="c-name" required autocomplete="name" aria-describedby="c-name-err">
-              <p class="field-error" id="c-name-err"></p>
-            </div>
-            <div class="field">
-              <label for="c-clinic">اسم العيادة / المركز <span class="opt">(اختياري)</span></label>
-              <input type="text" id="c-clinic" autocomplete="organization">
-            </div>
+        <form id="demo-form" novalidate>
+          <div class="field">
+            <label for="d-name">اسم الدكتور / المسؤول <span class="req" aria-hidden="true">*</span><span class="sr-only">(مطلوب)</span></label>
+            <input type="text" id="d-name" autocomplete="name" required aria-describedby="d-name-err">
+            <p class="error" id="d-name-err"></p>
           </div>
-
-          <div class="form-row">
-            <div class="field">
-              <label for="c-users">مستخدمين إضافيين <span class="opt">(اختياري)</span></label>
-              <input type="text" id="c-users" inputmode="numeric" placeholder="مثلاً: 2" aria-describedby="c-users-err">
-              <p class="field-error" id="c-users-err"></p>
-            </div>
-            <div class="field">
-              <label for="c-city">المدينة / المنطقة <span class="opt">(اختياري)</span></label>
-              <input type="text" id="c-city" placeholder="القاهرة، الجيزة، الإسكندرية...">
-            </div>
+          <div class="field">
+            <label for="d-clinic">اسم العيادة / المركز <span class="opt">(اختياري)</span></label>
+            <input type="text" id="d-clinic" autocomplete="organization">
           </div>
-
-          <fieldset id="c-method" aria-describedby="c-method-err">
-            <legend>طريقة العرض المفضلة <span class="req" aria-hidden="true">*</span></legend>
+          <div class="field">
+            <label for="d-extra">مستخدمين إضافيين فوق الـ 4 حسابات <span class="opt">(اختياري)</span></label>
+            <input type="text" id="d-extra" inputmode="numeric" autocomplete="off" placeholder="0" aria-describedby="d-extra-err">
+            <p class="error" id="d-extra-err"></p>
+          </div>
+          <fieldset id="d-method" aria-describedby="d-method-err">
+            <legend>طريقة الديمو المفضلة <span class="req" aria-hidden="true">*</span></legend>
             <div class="choices">
-              <label class="choice"><input type="radio" name="method" value="عرض أونلاين" checked><span>عرض أونلاين</span></label>
+              <label class="choice"><input type="radio" name="method" value="أونلاين" checked><span>ديمو أونلاين</span></label>
               <label class="choice"><input type="radio" name="method" value="زيارة للعيادة حسب الترتيب"><span>زيارة للعيادة حسب الترتيب</span></label>
             </div>
-            <p class="field-error" id="c-method-err"></p>
+            <p class="error" id="d-method-err"></p>
           </fieldset>
-
-          <div>
-            <button class="btn btn-primary" type="submit">افتح واتساب لطلب العرض</button>
-          </div>
-          <p class="form-help">الزر بيجهّز رسالة واتساب تراجعها وتبعتها بنفسك لتأكيد الميعاد.</p>
-          <p class="form-status" id="c-status" role="status" aria-live="polite"></p>
+          <button class="btn btn-primary" type="submit">احجز الديمو عبر واتساب</button>
+          <p class="form-help">الزر بيفتح رسالة واتساب جاهزة تراجعها وتبعتها بنفسك وهنأكد معاك الميعاد.</p>
+          <p class="status" id="d-status" role="status" aria-live="polite"></p>
         </form>
       </div>
     </div>
   </section>
 </main>
 
-<footer class="site-footer">
+<footer>
   <div class="wrap">
-    <div class="foot-grid">
-      <div class="foot-brand">
-        <a class="brand" href="#main">
-          <img src="../../assets/logo.png" alt="Orbis" width="28" height="28">
-          <span class="brand-name">نظام أوربيس للعيادات</span>
-        </a>
-        <p>إدارة متكاملة لعيادات الأسنان في مصر — أحد منتجات <span class="latin">Orbis Solutions</span>.</p>
-      </div>
-      <div class="foot-col">
-        <h4>نظام العيادات</h4>
-        <ul>
-          <li><a href="#intro-video">فيديو التعريف</a></li>
-          <li><a href="#workflow">دورة الشغل</a></li>
-          <li><a href="#screenshots">الشاشات</a></li>
-          <li><a href="#pricing">الاشتراك والأسعار</a></li>
-        </ul>
-      </div>
-      <div class="foot-col">
-        <h4>منتجات Orbis</h4>
-        <ul>
-          <li><a href="../">موقع Orbis الرئيسي</a></li>
-          <li><a href="../grantira/">جرانتيرا لمكاتب المحاماة</a></li>
-          <li><a href="../#barber">نظام صالونات الحلاقة</a></li>
-        </ul>
-      </div>
-      <div class="foot-col">
-        <h4>التواصل واللغة</h4>
-        <ul>
-          <li><a href="tel:+201100795310">اتصال: <span dir="ltr">+20 110 079 5310</span></a></li>
-          <li><a href="https://wa.me/201100795310" target="_blank" rel="noopener">واتساب مباشر</a></li>
-          <li><a class="latin" href="../../clinic/" hreflang="en" lang="en" data-lang="en">English Version</a></li>
-        </ul>
-      </div>
+    <div class="foot">
+      <div><b>Orbis Clinic Suite — من <span class="latin">Orbis Solutions</span></b><p>برنامج متكامل لإدارة عيادات الأسنان في مصر.</p></div>
+      <ul>
+        <li><a href="../">موقع Orbis</a></li>
+        <li><a href="../grantira/">جرانتيرا</a></li>
+        <li><a href="../../clinic/" hreflang="en">English version</a></li>
+      </ul>
+      <ul>
+        <li><a href="tel:+201100795310">اتصال: <span dir="ltr">+20 110 079 5310</span></a></li>
+        <li><a href="https://wa.me/201100795310" target="_blank" rel="noopener">واتساب</a></li>
+        <li><a href="#demo">احجز ديمو</a></li>
+      </ul>
     </div>
-    <div class="foot-base">
-      <span>© <span id="year">2026</span> Orbis للحلول البرمجية والتكنولوجيا</span>
-      <span dir="ltr">+20 110 079 5310</span>
-    </div>
+    <p class="foot-base">© <span id="year">2026</span> Orbis للحلول البرمجية والتكنولوجيا</p>
   </div>
 </footer>
 
 <div class="sticky-cta" id="sticky-cta">
-  <a class="btn btn-primary" href="#demo">احجز عرض لنظام العيادات</a>
+  <a class="btn btn-primary" href="#demo">احجز ديمو لـ Orbis Clinic Suite</a>
 </div>
 
-<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="الصورة بالحجم الكامل">
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="الصورة بالحجم الكامل" data-open-label="افتح الصورة بالحجم الكامل">
   <button class="lb-btn lb-close" type="button" aria-label="إغلاق">&times;</button>
-  <button class="lb-btn lb-prev" type="button" aria-label="الشاشة التالية">&lsaquo;</button>
-  <figure><img alt=""><figcaption></figcaption></figure>
-  <button class="lb-btn lb-next" type="button" aria-label="الشاشة السابقة">&rsaquo;</button>
+  <button class="lb-btn lb-prev" type="button" aria-label="الشاشة السابقة">&lsaquo;</button>
+  <figure style="margin:0;display:grid;gap:10px;justify-items:center;min-width:0"><img alt=""><figcaption></figcaption></figure>
+  <button class="lb-btn lb-next" type="button" aria-label="الشاشة التالية">&rsaquo;</button>
 </div>
 
-<script src="../../assets/js/orbis.js"></script>
 <script>
+document.getElementById('year').textContent = new Date().getFullYear();
+
+/* Mobile menu */
 (function () {
-  /* Intro video launcher — plays ../../assets/video/clinic-intro.mp4 once added */
-  var playBtn = document.getElementById('intro-play-btn');
-  var videoStage = document.getElementById('clinic-video-stage');
-  var introSrc = '../../assets/video/clinic-intro.mp4';
-  if (playBtn && videoStage) {
-    playBtn.addEventListener('click', function () {
-      var video = document.createElement('video');
-      video.controls = true;
-      video.autoplay = true;
-      video.playsInline = true;
-      video.poster = '../../assets/video/clinic-intro-poster.webp';
-      var source = document.createElement('source');
-      source.src = introSrc;
-      source.type = 'video/mp4';
-      video.appendChild(source);
-      video.addEventListener('error', function () {
-        videoStage.innerHTML = '<div style="height:100%;display:grid;place-items:center;padding:24px;text-align:center;color:#fff;background:#121b22"><div><p style="font-weight:600;margin-bottom:8px">فيديو التعريف جاري تجهيزه ورفعه على الصفحة</p><a class="btn btn-primary btn-sm" href="#demo">احجز عرض حي على واتساب</a></div></div>';
-      }, true);
-      videoStage.innerHTML = '';
-      videoStage.appendChild(video);
-    });
+  var burger = document.querySelector('.burger');
+  var drop = document.getElementById('drop');
+  function set(on) {
+    drop.classList.toggle('open', on);
+    burger.setAttribute('aria-expanded', String(on));
+    burger.setAttribute('aria-label', on ? 'إغلاق القائمة' : 'فتح القائمة');
   }
+  burger.addEventListener('click', function () { set(!drop.classList.contains('open')); });
+  drop.addEventListener('click', function (e) { if (e.target.closest('a')) set(false); });
+  document.addEventListener('click', function (e) { if (drop.classList.contains('open') && !e.target.closest('.bar')) set(false); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && drop.classList.contains('open')) { set(false); burger.focus(); } });
+})();
 
-  /* Interactive pricing calculator (800 EGP + 150 EGP per extra user) */
-  var BASE = 800, EXTRA = 150, extraUsers = 0;
+/* Intro video player */
+(function () {
+  var btn = document.getElementById('intro-play-btn');
+  var stage = document.getElementById('clinic-video-stage');
+  if (!btn || !stage) return;
+  btn.addEventListener('click', function () {
+    var v = document.createElement('video');
+    v.controls = true;
+    v.autoplay = true;
+    v.playsInline = true;
+    v.poster = '../../assets/video/clinic-intro-poster.webp';
+    var s = document.createElement('source');
+    s.src = '../../assets/video/clinic-intro.mp4';
+    s.type = 'video/mp4';
+    v.appendChild(s);
+    stage.innerHTML = '';
+    stage.appendChild(v);
+  });
+})();
+
+/* Extra users calculator (800 EGP for 4 users + 150 EGP per extra user) */
+(function () {
+  var BASE = 800, EXTRA = 150, BASE_SEATS = 4, extra = 0;
   var countEl = document.getElementById('u-count');
+  var seatsEl = document.getElementById('u-seats');
   var totalEl = document.getElementById('u-total');
-  var usersField = document.getElementById('c-users');
-  function renderPrice() {
-    countEl.textContent = String(extraUsers);
-    totalEl.textContent = (BASE + extraUsers * EXTRA).toLocaleString('en-US') + ' ج.م / شهر';
+  var fieldEl = document.getElementById('d-extra');
+  function render() {
+    countEl.textContent = String(extra);
+    seatsEl.textContent = String(BASE_SEATS + extra);
+    totalEl.textContent = (BASE + extra * EXTRA).toLocaleString('en-US') + ' ج.م / شهر';
   }
-  document.getElementById('u-minus').addEventListener('click', function () {
-    if (extraUsers > 0) { extraUsers--; renderPrice(); }
-  });
-  document.getElementById('u-plus').addEventListener('click', function () {
-    if (extraUsers < 30) { extraUsers++; renderPrice(); }
-  });
-  document.getElementById('pricing-cta').addEventListener('click', function () {
-    if (extraUsers > 0 && usersField) usersField.value = String(extraUsers);
-  });
+  document.getElementById('u-minus').addEventListener('click', function () { if (extra > 0) { extra--; render(); } });
+  document.getElementById('u-plus').addEventListener('click', function () { if (extra < 30) { extra++; render(); } });
+  document.getElementById('pricing-cta').addEventListener('click', function () { if (extra > 0) fieldEl.value = String(extra); });
+})();
 
-  /* WhatsApp demo form */
-  var form = document.getElementById('clinic-demo-form');
-  var nameEl = document.getElementById('c-name');
-  var clinicEl = document.getElementById('c-clinic');
-  var cityEl = document.getElementById('c-city');
-  var statusEl = document.getElementById('c-status');
+/* Sticky mobile CTA */
+(function () {
+  var bar = document.getElementById('sticky-cta');
+  if (!('IntersectionObserver' in window)) return;
+  new IntersectionObserver(function (entries) {
+    entries.forEach(function (en) { bar.classList.toggle('hide', en.isIntersecting); });
+  }, { threshold: 0.15 }).observe(document.getElementById('demo'));
+})();
 
-  nameEl.addEventListener('input', function () {
-    if (nameEl.value.trim()) {
-      document.getElementById('c-name-err').textContent = '';
-      nameEl.removeAttribute('aria-invalid');
+/* Screenshot tabs */
+(function () {
+  var g = document.querySelector('[data-gallery]');
+  var img = g.querySelector('.viewer-main');
+  var cap = g.querySelector('.shot figcaption');
+  var panel = document.getElementById('shot-panel');
+  var tabs = Array.prototype.slice.call(g.querySelectorAll('.tab'));
+  function select(t, focus) {
+    tabs.forEach(function (o) { var on = o === t; o.setAttribute('aria-selected', String(on)); o.tabIndex = on ? 0 : -1; });
+    panel.setAttribute('aria-labelledby', t.id);
+    cap.textContent = t.dataset.desc;
+    if (focus) t.focus();
+    if (img.getAttribute('src') === t.dataset.src) return;
+    img.style.opacity = '0.2';
+    var next = new Image();
+    next.onload = next.onerror = function () { if (t.getAttribute('aria-selected') !== 'true') return; img.src = t.dataset.src; img.alt = t.dataset.alt; img.width = t.dataset.w; img.height = t.dataset.h; img.style.opacity = '1'; };
+    next.src = t.dataset.src;
+  }
+  tabs.forEach(function (t, i) {
+    t.addEventListener('click', function () { select(t, false); });
+    t.addEventListener('keydown', function (e) {
+      var j = null;
+      if (e.key === 'ArrowLeft') j = i + 1;
+      else if (e.key === 'ArrowRight') j = i - 1;
+      else if (e.key === 'Home') j = 0;
+      else if (e.key === 'End') j = tabs.length - 1;
+      if (j === null) return;
+      e.preventDefault();
+      select(tabs[(j + tabs.length) % tabs.length], true);
+    });
+  });
+})();
+
+/* Lightbox */
+(function () {
+  var lb = document.getElementById('lightbox');
+  var big = lb.querySelector('img'), cap = lb.querySelector('figcaption');
+  var set = [], idx = 0, opener = null;
+  var icon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>';
+  function screensFor(img) {
+    var g = img.closest('[data-gallery]');
+    if (g) {
+      var tabs = Array.prototype.slice.call(g.querySelectorAll('.tab'));
+      return { list: tabs.map(function (t) { return { src: t.dataset.src, alt: t.dataset.desc }; }), at: Math.max(0, tabs.findIndex(function (t) { return t.dataset.src === img.getAttribute('src'); })) };
     }
+    return { list: [{ src: img.getAttribute('src'), alt: img.alt }], at: 0 };
+  }
+  function show(i) {
+    idx = (i + set.length) % set.length;
+    big.src = set[idx].src; big.alt = set[idx].alt; cap.textContent = set[idx].alt + (set.length > 1 ? '  ·  ' + (idx + 1) + ' / ' + set.length : '');
+  }
+  function open(img) {
+    var s = screensFor(img); set = s.list; opener = document.activeElement;
+    lb.classList.toggle('single', set.length < 2); show(s.at);
+    lb.classList.add('open'); document.body.classList.add('lb-open'); lb.querySelector('.lb-close').focus();
+  }
+  function close() { lb.classList.remove('open'); document.body.classList.remove('lb-open'); if (opener && opener.focus) opener.focus(); }
+  document.querySelectorAll('[data-gallery] .frame-inner img').forEach(function (img) {
+    img.classList.add('zoomable'); img.addEventListener('click', function () { open(img); });
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'zoom-hint'; b.innerHTML = icon;
+    b.setAttribute('aria-label', lb.dataset.openLabel); b.addEventListener('click', function () { open(img); });
+    img.parentNode.appendChild(b);
   });
-  usersField.addEventListener('input', function () {
-    document.getElementById('c-users-err').textContent = '';
-    usersField.removeAttribute('aria-invalid');
+  lb.querySelector('.lb-close').addEventListener('click', close);
+  lb.querySelector('.lb-prev').addEventListener('click', function () { show(idx - 1); });
+  lb.querySelector('.lb-next').addEventListener('click', function () { show(idx + 1); });
+  lb.addEventListener('click', function (e) { if (e.target === lb || e.target.tagName === 'FIGURE') close(); });
+  document.addEventListener('keydown', function (e) {
+    if (!lb.classList.contains('open')) return;
+    if (e.key === 'Escape') close(); else if (e.key === 'ArrowRight') show(idx - 1); else if (e.key === 'ArrowLeft') show(idx + 1);
   });
+})();
 
+/* WhatsApp Demo Form */
+(function () {
+  var form = document.getElementById('demo-form');
+  var name = document.getElementById('d-name');
+  var clinic = document.getElementById('d-clinic');
+  var extra = document.getElementById('d-extra');
+  var status = document.getElementById('d-status');
+  function digits(s) { return s.replace(/[٠-٩]/g, function (d) { return String(d.charCodeAt(0) - 0x660); }).replace(/[۰-۹]/g, function (d) { return String(d.charCodeAt(0) - 0x6F0); }).trim(); }
+  function setErr(el, id, msg) { document.getElementById(id).textContent = msg; if (msg) el.setAttribute('aria-invalid', 'true'); else el.removeAttribute('aria-invalid'); return !msg; }
+  form.addEventListener('input', function (e) {
+    if (e.target === name && name.value.trim()) setErr(name, 'd-name-err', '');
+    if (e.target === extra) setErr(extra, 'd-extra-err', '');
+  });
   form.addEventListener('submit', function (e) {
     e.preventDefault();
-    var name = nameEl.value.trim();
-    var usersVal = window.orbisNormalizeDigits(usersField.value);
-    var methodRadio = form.querySelector('input[name="method"]:checked');
-    var ok = true;
-
-    if (!name) {
-      document.getElementById('c-name-err').textContent = 'اكتب الاسم عشان نعرف نتواصل معاك.';
-      nameEl.setAttribute('aria-invalid', 'true');
-      nameEl.focus();
-      ok = false;
-    }
-    if (usersVal && !(/^\d{1,3}$/.test(usersVal))) {
-      document.getElementById('c-users-err').textContent = 'اكتب العدد بالأرقام أو سيب الخانة فاضية.';
-      usersField.setAttribute('aria-invalid', 'true');
-      if (ok) usersField.focus();
-      ok = false;
-    }
-    if (!ok) return;
-
-    var lines = ['أهلًا أوربيس، عايز أحجز عرض لنظام العيادات (Orbis Clinic Suite).', 'الاسم: ' + name];
-    if (clinicEl.value.trim()) lines.push('العيادة: ' + clinicEl.value.trim());
-    if (cityEl.value.trim()) lines.push('المدينة: ' + cityEl.value.trim());
-    if (usersVal) lines.push('مستخدمين إضافيين متوقعين: ' + usersVal + ' (الإجمالي التقديري: ' + (BASE + Number(usersVal) * EXTRA) + ' ج.م/شهر)');
-    if (methodRadio) lines.push('طريقة العرض: ' + methodRadio.value);
-    lines.push('مصدر الطلب: صفحة نظام العيادات (عربي)');
-
+    var exVal = digits(extra.value);
+    var ok = [
+      setErr(name, 'd-name-err', name.value.trim() ? '' : 'اكتب اسمك عشان نعرف نتواصل معاك.'),
+      setErr(extra, 'd-extra-err', !exVal || /^\d{1,3}$/.test(exVal) ? '' : 'اكتب العدد بالأرقام أو سيب الخانة فاضية.')
+    ];
+    if (ok.indexOf(false) !== -1) { [name, extra][ok.indexOf(false)].focus(); return; }
+    var method = (form.querySelector('input[name="method"]:checked') || {}).value || 'أونلاين';
+    var lines = ['أهلًا، عايز أحجز ديمو لبرنامج Orbis Clinic Suite.', 'الاسم: ' + name.value.trim()];
+    if (clinic.value.trim()) lines.push('العيادة: ' + clinic.value.trim());
+    if (exVal && Number(exVal) > 0) lines.push('مستخدمين إضافيين: ' + exVal + ' (الإجمالي التقديري: ' + (800 + Number(exVal) * 150) + ' ج.م / شهر)');
+    lines.push('طريقة الديمو المفضلة: ' + method);
+    lines.push('مصدر الطلب: صفحة Orbis Clinic Suite (عربي)');
     var url = 'https://wa.me/201100795310?text=' + encodeURIComponent(lines.join('\n'));
     window.open(url, '_blank', 'noopener');
-    statusEl.innerHTML = 'فتحنا واتساب برسالة جاهزة. لو مفتحش تلقائياً، <a target="_blank" rel="noopener">اضغط هنا</a>.';
-    statusEl.querySelector('a').href = url;
+    status.innerHTML = 'فتحنا واتساب برسالة جاهزة. لو مفتحش تلقائياً، <a target="_blank" rel="noopener">افتحه من هنا</a>.';
+    status.querySelector('a').href = url;
   });
 })();
 </script>

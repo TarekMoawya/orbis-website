@@ -1,213 +1,143 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<title>دليل تشغيل وشروحات نظام أوربيس للعيادات — خاص بالدكاترة المشتركين</title>
-<meta name="description" content="مكتبة فيديوهات الشرح والتدريب الخاصة بالأطباء وفريق العيادة المشتركين في نظام أوربيس للعيادات.">
+<title>دليل تشغيل وشروحات Orbis Clinic Suite — خاص بالدكاترة المشتركين</title>
+<meta name="theme-color" content="#06141c">
 <link rel="icon" type="image/png" href="../../../assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../../assets/css/orbis.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap">
 <style>
-  .tut-layout {
-    display: grid;
-    grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.85fr);
-    gap: 24px;
-    align-items: start;
-  }
-  .tut-player-card {
-    background: var(--surface);
-    border: 1px solid var(--line);
-    border-radius: var(--r-lg);
-    overflow: hidden;
-    box-shadow: var(--shadow-sm);
-  }
-  .tut-stage {
-    aspect-ratio: 16 / 9;
-    background: #121b22;
-    position: relative;
-    display: grid;
-    place-items: center;
-  }
-  .tut-stage iframe,
-  .tut-stage video {
-    width: 100%;
-    height: 100%;
-    border: 0;
-    display: block;
-  }
-  .tut-info {
-    padding: 20px 24px 24px;
-    display: grid;
-    gap: 8px;
-  }
-  .tut-info p { color: var(--muted); font-size: 15px; }
+:root {
+  --bg: #06141c;
+  --bg-2: #0a1e29;
+  --panel: #0d2633;
+  --ink: #eaf4f7;
+  --muted: #9db4be;
+  --line: #17333f;
+  --teal: #19d3c0;
+  --on-accent: #04121a;
+  --font: "IBM Plex Sans Arabic", "Segoe UI", Tahoma, system-ui, sans-serif;
+  --latin: "Unbounded", "Arial Black", system-ui, sans-serif;
+  --max: 1180px;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 400 1.04rem/1.7 var(--font); -webkit-font-smoothing: antialiased; }
+a { color: inherit; }
+button { font: inherit; color: inherit; cursor: pointer; }
+.wrap { max-width: var(--max); margin-inline: auto; padding-inline: 16px; }
+@media (min-width: 600px) { .wrap { padding-inline: 24px; } }
+.header { position: sticky; top: 0; z-index: 50; padding-top: 10px; }
+.bar { display: flex; align-items: center; gap: 12px; padding: 8px 14px 8px 8px; border: 1px solid var(--line); border-radius: 999px; background: color-mix(in srgb, var(--bg-2) 88%, transparent); backdrop-filter: blur(14px); }
+.brand { display: grid; text-decoration: none; line-height: 1.2; margin-inline-end: auto; }
+.brand b { font-size: 1.05rem; }
+.brand small { color: var(--muted); font-size: .78rem; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 40px; padding: 8px 16px; border-radius: 999px; font-weight: 600; font-size: .9rem; text-decoration: none; border: 1px solid transparent; white-space: nowrap; }
+.btn-primary { background: var(--teal); color: var(--on-accent); }
+.btn-ghost { border-color: var(--line); background: var(--panel); }
 
-  .playlist {
-    background: var(--surface);
-    border: 1px solid var(--line);
-    border-radius: var(--r-lg);
-    padding: 16px;
-    display: grid;
-    gap: 8px;
-  }
-  .playlist-head {
-    padding: 4px 8px 12px;
-    border-bottom: 1px solid var(--line);
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    font-size: 14px;
-    color: var(--muted);
-  }
-  .playlist-head strong { color: var(--ink); font-size: 15px; }
-  .lesson-btn {
-    width: 100%;
-    text-align: start;
-    padding: 12px 14px;
-    border-radius: var(--r-sm);
-    border: 1px solid transparent;
-    background: transparent;
-    display: grid;
-    grid-template-columns: 32px minmax(0, 1fr);
-    gap: 12px;
-    align-items: start;
-    transition: background-color 0.14s ease, border-color 0.14s ease;
-  }
-  .lesson-btn:hover { background: var(--bg); }
-  .lesson-btn[aria-current="true"] {
-    background: var(--clinic-soft);
-    border-color: #c8dcff;
-  }
-  .lesson-num {
-    width: 30px;
-    height: 30px;
-    border-radius: var(--r-xs);
-    background: var(--bg-alt);
-    color: var(--ink-2);
-    font-weight: 700;
-    font-size: 13px;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-  }
-  .lesson-btn[aria-current="true"] .lesson-num {
-    background: var(--clinic);
-    color: #fff;
-  }
-  .lesson-btn b { display: block; font-size: 14.5px; color: var(--ink); margin-bottom: 2px; }
-  .lesson-btn small { display: block; font-size: 13px; color: var(--muted); }
+main { padding-block: 36px 64px; }
+.eyebrow { color: var(--teal); font-weight: 600; font-size: .9rem; margin: 0 0 8px; }
+h1 { margin: 0 0 10px; font-size: clamp(1.5rem, 3.6vw, 2.3rem); line-height: 1.3; }
+.lede { margin: 0 0 28px; color: var(--muted); max-width: 62ch; }
 
-  .support-strip {
-    margin-top: 28px;
-    background: var(--surface);
-    border: 1px solid var(--line);
-    border-radius: var(--r-md);
-    padding: 20px 24px;
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: space-between;
-    gap: 16px;
-  }
+.tut-grid { display: grid; gap: 20px; grid-template-columns: 1fr; }
+@media (min-width: 920px) { .tut-grid { grid-template-columns: minmax(0, 1.35fr) minmax(0, .85fr); align-items: start; } }
 
-  @media (max-width: 920px) {
-    .tut-layout { grid-template-columns: 1fr; }
-  }
+.player-card { border-radius: 20px; border: 1px solid var(--line); background: var(--bg-2); overflow: hidden; }
+.stage { aspect-ratio: 16 / 9; background: #000; }
+.stage iframe, .stage video { width: 100%; height: 100%; border: 0; display: block; }
+.player-info { padding: 20px 22px 24px; display: grid; gap: 8px; }
+.player-info h2 { margin: 0; font-size: 1.25rem; }
+.player-info p { margin: 0; color: var(--muted); font-size: .96rem; }
+.player-info a { color: var(--teal); font-weight: 600; text-decoration: none; }
+.player-info a:hover { text-decoration: underline; }
+
+.playlist { border-radius: 20px; border: 1px solid var(--line); background: var(--bg-2); padding: 14px; display: grid; gap: 8px; }
+.playlist-head { display: flex; justify-content: space-between; align-items: center; padding: 4px 8px 12px; border-bottom: 1px solid var(--line); font-size: .9rem; color: var(--muted); }
+.playlist-head strong { color: var(--ink); font-size: 1rem; }
+.lesson { width: 100%; text-align: start; padding: 12px; border-radius: 14px; border: 1px solid transparent; background: transparent; display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 12px; align-items: start; }
+.lesson:hover { background: var(--panel); }
+.lesson[aria-current="true"] { background: color-mix(in srgb, var(--teal) 12%, var(--panel)); border-color: color-mix(in srgb, var(--teal) 45%, var(--line)); }
+.num { width: 32px; height: 32px; border-radius: 10px; background: var(--bg); border: 1px solid var(--line); color: var(--muted); font-weight: 700; font-size: .85rem; display: grid; place-items: center; }
+.lesson[aria-current="true"] .num { background: var(--teal); border-color: var(--teal); color: var(--on-accent); }
+.lesson b { display: block; font-size: .96rem; margin-bottom: 2px; }
+.lesson small { display: block; font-size: .85rem; color: var(--muted); }
+
+.support { margin-top: 24px; padding: 20px 24px; border-radius: 18px; border: 1px solid var(--line); background: var(--bg-2); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; }
+.support p { margin: 4px 0 0; color: var(--muted); font-size: .92rem; }
+footer { border-top: 1px solid var(--line); padding-block: 24px; color: var(--muted); font-size: .88rem; }
 </style>
 </head>
-<body class="theme-clinic">
-<a class="skip-link" href="#main">الانتقال إلى المحتوى</a>
-
-<header class="site-header">
-  <div class="wrap header-inner">
-    <a class="brand" href="../">
-      <img src="../../../assets/logo.png" alt="Orbis" width="30" height="30">
-      <span class="brand-name">شروحات نظام العيادات</span>
-      <span class="brand-sub">دليل المشتركين</span>
-    </a>
-
-    <div class="header-actions">
-      <a class="btn btn-secondary btn-sm" href="../">صفحة البرنامج</a>
-      <a class="btn btn-primary btn-sm" href="https://wa.me/201100795310?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D8%A3%D9%88%D8%B1%D8%A8%D9%8A%D8%B3%D8%8C%20%D8%B9%D9%86%D8%AF%D9%8A%20%D8%B3%D8%A4%D8%A7%D9%84%20%D9%81%D9%8A%20%D8%AA%D8%B4%D8%BA%D9%8A%D9%84%20%D9%86%D8%B8%D8%A7%D9%85%20%D8%A7%D9%84%D8%B9%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA." target="_blank" rel="noopener">دعم فني واتساب</a>
+<body>
+<header class="header">
+  <div class="wrap">
+    <div class="bar">
+      <a class="brand" href="../"><b>شروحات Orbis Clinic Suite</b><small>دليل الدكاترة المشتركين</small></a>
+      <a class="btn btn-ghost" href="../">صفحة البرنامج</a>
+      <a class="btn btn-primary" href="https://wa.me/201100795310?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D8%A3%D9%88%D8%B1%D8%A8%D9%8A%D8%B3%D8%8C%20%D8%B9%D9%86%D8%AF%D9%8A%20%D8%B3%D8%A4%D8%A7%D9%84%20%D9%81%D9%8A%20%D8%AA%D8%B4%D8%BA%D9%8A%D9%84%20Orbis%20Clinic%20Suite." target="_blank" rel="noopener">دعم فني واتساب</a>
     </div>
   </div>
 </header>
 
-<main id="main">
-  <section style="padding-block:clamp(36px,5vw,56px)">
-    <div class="wrap">
-      <div class="section-head" style="margin-bottom:28px">
-        <p class="kicker">مكتبة التدريب — خاص بالعيادات المشتركة</p>
-        <h1>دليل تشغيل نظام أوربيس للعيادات خطوة بخطوة</h1>
-        <p class="lede">فيديوهات قصيرة ومرتّبة ليك ولفريق الاستقبال والمساعدين. اختار أي درس من القائمة عشان يشتغل فوراً.</p>
-      </div>
-
-      <div class="tut-layout">
-        <div class="tut-player-card">
-          <div class="tut-stage" id="tut-stage">
-            <div style="padding:28px;text-align:center;color:#e4e9ec;max-width:440px">
-              <p style="font-weight:700;font-size:17px;margin-bottom:8px;color:#fff" id="tut-placeholder-title">جاري ربط فيديوهات الشرح من Google Drive</p>
-              <p style="font-size:14px;opacity:0.85;margin-bottom:16px">بمجرد ربط فولدر الفيديوهات هتظهر كل الحلقات هنا مباشرة للتشغيل الفوري، أو تقدر تفتح فولدر الشروحات مباشرة من الزر بالأسفل.</p>
-              <a class="btn btn-primary btn-sm" href="https://drive.google.com/drive/folders/1LUr7ACheS_cOAq6KHp9PtZJGmMRS8Ge-?usp=sharing" target="_blank" rel="noopener">فتح فولدر فيديوهات الشرح على Drive</a>
-            </div>
-          </div>
-          <div class="tut-info">
-            <h2 id="tut-title" style="font-size:1.35rem">01 — نظرة عامة على النظام وبداية التشغيل</h2>
-            <p id="tut-desc">جولة سريعة في الشاشة الرئيسية والتنقل بين أقسام العيادة وإعداد المستخدمين والصلاحيات.</p>
-          </div>
-        </div>
-
-        <aside class="playlist" aria-label="قائمة دروس الشرح">
-          <div class="playlist-head">
-            <strong>دروس الشرح</strong>
-            <span id="tut-count">جاهز للإضافة من Drive</span>
-          </div>
-          <div id="lesson-list"></div>
-        </aside>
-      </div>
-
-      <div class="support-strip">
-        <div>
-          <strong style="display:block;font-size:16px;margin-bottom:2px">محتاج مساعدة في إعداد جهاز أو إضافة مستخدم جديد؟</strong>
-          <span style="font-size:14px;color:var(--muted)">فريق الدعم الفني متاح معاك مباشرة على واتساب لتدريب الفريق أو حل أي استفسار.</span>
-        </div>
-        <a class="btn btn-primary btn-sm" href="https://wa.me/201100795310?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D8%A3%D9%88%D8%B1%D8%A8%D9%8A%D8%B3%D8%8C%20%D9%85%D8%AD%D8%AA%D8%A7%D8%AC%20%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A9%20%D9%81%D9%8A%20%D9%86%D8%B8%D8%A7%D9%85%20%D8%A7%D9%84%D8%B9%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA." target="_blank" rel="noopener">تواصل مع الدعم الفني</a>
-      </div>
-    </div>
-  </section>
-</main>
-
-<footer class="site-footer">
+<main>
   <div class="wrap">
-    <div class="foot-base" style="margin-top:0;padding-top:0;border-top:0">
-      <span>© <span id="year">2026</span> Orbis للحلول البرمجية والتكنولوجيا — صفحة تدريب خاصة بالمشتركين</span>
-      <span dir="ltr">+20 110 079 5310</span>
+    <p class="eyebrow">مكتبة الشروحات — خاص بالعيادات المشتركة</p>
+    <h1>دليل تشغيل Orbis Clinic Suite خطوة بخطوة</h1>
+    <p class="lede">فيديوهات الشرح الكاملة لكل دور في العيادة (الاستقبال، الدكتور، والأدمن). اختار أي فيديو من القائمة للتشغيل الفوري.</p>
+
+    <div class="tut-grid">
+      <div class="player-card">
+        <div class="stage" id="tut-stage"></div>
+        <div class="player-info">
+          <h2 id="tut-title"></h2>
+          <p id="tut-desc"></p>
+        </div>
+      </div>
+      <aside class="playlist" aria-label="قائمة فيديوهات الشرح">
+        <div class="playlist-head">
+          <strong>فيديوهات الشرح</strong>
+          <span id="tut-count"></span>
+        </div>
+        <div id="lesson-list"></div>
+      </aside>
+    </div>
+
+    <div class="support">
+      <div>
+        <b>محتاج مساعدة في تجهيز جهاز أو إضافة مستخدم جديد؟</b>
+        <p>فريق الدعم متاح معاك مباشرة على واتساب لتدريب فريق العيادة وحل أي استفسار.</p>
+      </div>
+      <a class="btn btn-primary" href="https://wa.me/201100795310" target="_blank" rel="noopener">تواصل على واتساب</a>
     </div>
   </div>
+</main>
+
+<footer>
+  <div class="wrap">© <span id="year">2026</span> Orbis للحلول البرمجية والتكنولوجيا — صفحة تدريب خاصة بالمشتركين</div>
 </footer>
 
-<script src="../../../assets/js/orbis.js"></script>
 <script>
-/* Tutorial lessons catalog: once Google Drive folder files are indexed,
-   populate each entry's `driveId` (for Drive preview embed) or `mp4` path. */
+document.getElementById('year').textContent = new Date().getFullYear();
+
 var CLINIC_TUTORIALS = [
   {
     num: '01',
     title: 'المقدمة ونظرة عامة على النظام',
-    summary: 'جولة سريعة في نظام أوربيس للعيادات وأهم أقسامه.',
-    desc: 'مقدمة سريعة تعرّفك على نظام أوربيس للعيادات، والأدوار المختلفة (أدمن، استقبال، دكتور)، وطريقة التنقل اليومية.',
+    summary: 'جولة سريعة في Orbis Clinic Suite وأهم أقسامه.',
+    desc: 'مقدمة سريعة تعرّفك على نظام أوربيس للعيادات والأدوار المختلفة داخل العيادة.',
     driveId: '14L4EARGswDBGPPtDlf9K_KwNYPPQ7fc1',
     mp4: '../../../assets/video/clinic-intro.mp4'
   },
   {
     num: '02',
     title: 'شرح شاشة الاستقبال والمواعيد (Receptionist)',
-    summary: 'تسجيل المرضى، حجز المواعيد، وقائمة الانتظار والفواتير.',
-    desc: 'دليل موظف الاستقبال خطوة بخطوة: إضافة مريض جديد، حجز وتعديل المواعيد، تحويل المريض لقائمة الانتظار، وتحصيل الدفعات.',
+    summary: 'تسجيل المرضى، حجز المواعيد، قائمة الانتظار والفواتير.',
+    desc: 'دليل موظف الاستقبال خطوة بخطوة: إضافة مريض جديد، حجز المواعيد، وتحصيل الدفعات.',
     driveId: '1yeZeMnn8XXLkx4v2T9HFOZ8DAbOuwWsD',
     mp4: ''
   },
@@ -215,7 +145,7 @@ var CLINIC_TUTORIALS = [
     num: '03',
     title: 'شرح شاشة الدكتور ومخطط الأسنان (Doctor)',
     summary: 'الكشف، مخطط الأسنان FDI، خطة العلاج، الأشعة والروشتة.',
-    desc: 'دليل الدكتور على الكمبيوتر أو تابلت أندرويد: متابعة قائمة الانتظار، تسجيل حالة كل سن في مخطط FDI، وكتابة خطة العلاج والروشتة.',
+    desc: 'دليل الدكتور على الكمبيوتر أو التابلت: قائمة الانتظار، مخطط FDI، وكتابة خطة العلاج والروشتة.',
     driveId: '1-AH9CvkLjEtNkCfmYAwwGvuJ5Et54szK',
     mp4: ''
   },
@@ -223,7 +153,7 @@ var CLINIC_TUTORIALS = [
     num: '04',
     title: 'شرح لوحة الأدمن والإدارة والمالية (Admin)',
     summary: 'إعداد العيادة، قائمة الأسعار، المخزن، الصلاحيات والأرباح.',
-    desc: 'دليل مدير وصاحب العيادة: إضافة الأطباء والمستخدمين، تعديل قائمة العلاجات والأسعار، متابعة المخزن والمصروفات وتقارير الربح الصافي.',
+    desc: 'دليل صاحب العيادة: إضافة الأطباء والمستخدمين، قائمة العلاجات والأسعار، المخزن وتقارير الربح الصافي.',
     driveId: '1vrhd9wpUKQH9hlg4brSAHhlLF8VdkZFi',
     mp4: ''
   },
@@ -231,7 +161,7 @@ var CLINIC_TUTORIALS = [
     num: '05',
     title: 'الشرح الكامل للنظام في فيديو واحد',
     summary: 'دورة الشغل الكاملة من الاستقبال للدكتور للإدارة المالية.',
-    desc: 'فيديو شامل يجمع دورة تشغيل العيادة بالكامل من البداية للنهاية للمراجعة السريعة أو تدريب فريق جديد.',
+    desc: 'فيديو شامل يجمع دورة تشغيل العيادة بالكامل من البداية للنهاية.',
     driveId: '1Glvkrq9A6znEG5FwdYU5mmbqfvsFQ0VV',
     mp4: ''
   }
@@ -242,23 +172,16 @@ var CLINIC_TUTORIALS = [
   var stageEl = document.getElementById('tut-stage');
   var titleEl = document.getElementById('tut-title');
   var descEl = document.getElementById('tut-desc');
-  var countEl = document.getElementById('tut-count');
-  countEl.textContent = CLINIC_TUTORIALS.length + ' فيديوهات';
+  document.getElementById('tut-count').textContent = CLINIC_TUTORIALS.length + ' فيديوهات';
 
-  function renderLesson(index) {
-    var item = CLINIC_TUTORIALS[index];
+  function select(i) {
+    var item = CLINIC_TUTORIALS[i];
     titleEl.textContent = item.num + ' — ' + item.title;
-    descEl.innerHTML = item.desc + (item.driveId
-      ? ' <a href="https://drive.google.com/file/d/' + item.driveId + '/view" target="_blank" rel="noopener" style="color:var(--clinic);font-weight:600;margin-inline-start:6px;white-space:nowrap">فتح الفيديو في نافذة منفصلة ↗</a>'
-      : '');
-
-    listEl.querySelectorAll('.lesson-btn').forEach(function (b, i) {
-      b.setAttribute('aria-current', i === index ? 'true' : 'false');
-    });
-
+    descEl.innerHTML = item.desc + ' <a href="https://drive.google.com/file/d/' + item.driveId + '/view" target="_blank" rel="noopener" style="margin-inline-start:6px;white-space:nowrap">فتح على Google Drive ↗</a>';
+    listEl.querySelectorAll('.lesson').forEach(function (b, idx) { b.setAttribute('aria-current', idx === i ? 'true' : 'false'); });
     if (item.mp4) {
       stageEl.innerHTML = '<video controls playsinline preload="metadata" poster="../../../assets/video/clinic-intro-poster.webp"><source src="' + item.mp4 + '" type="video/mp4"></video>';
-    } else if (item.driveId) {
+    } else {
       stageEl.innerHTML = '<iframe src="https://drive.google.com/file/d/' + item.driveId + '/preview" allow="autoplay; fullscreen" allowfullscreen title="' + item.title + '"></iframe>';
     }
   }
@@ -266,13 +189,12 @@ var CLINIC_TUTORIALS = [
   CLINIC_TUTORIALS.forEach(function (item, idx) {
     var btn = document.createElement('button');
     btn.type = 'button';
-    btn.className = 'lesson-btn';
-    btn.innerHTML = '<span class="lesson-num">' + item.num + '</span><span><b>' + item.title + '</b><small>' + item.summary + '</small></span>';
-    btn.addEventListener('click', function () { renderLesson(idx); });
+    btn.className = 'lesson';
+    btn.innerHTML = '<span class="num">' + item.num + '</span><span><b>' + item.title + '</b><small>' + item.summary + '</small></span>';
+    btn.addEventListener('click', function () { select(idx); });
     listEl.appendChild(btn);
   });
-
-  renderLesson(0);
+  select(0);
 })();
 </script>
 </body>
